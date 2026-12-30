@@ -84,6 +84,7 @@
   const footerUpdated = document.getElementById("footer-updated");
   const tabButtons = document.querySelectorAll(".tab-btn");
 
+  const DATA_BASE = window.AI_DAILY_DATA_BASE || "data";
   let currentReport = null;
   let activeNewsFilter = "all";
   let searchQuery = "";
@@ -305,7 +306,7 @@
   async function loadReport(dateStr) {
     hideBanner();
     try {
-      const res = await fetch(`data/${encodeURIComponent(dateStr)}.json?t=${Date.now()}`);
+      const res = await fetch(`${DATA_BASE}/${encodeURIComponent(dateStr)}.json?t=${Date.now()}`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       currentReport = await res.json();
       renderMetaAndAll();
@@ -356,7 +357,7 @@
     applyStaticTranslations();
 
     try {
-      const idxRes = await fetch(`data/index.json?t=${Date.now()}`);
+      const idxRes = await fetch(`${DATA_BASE}/index.json?t=${Date.now()}`);
       if (!idxRes.ok) throw new Error(`HTTP ${idxRes.status}`);
       const idx = await idxRes.json();
       const dates = idx.dates || [];

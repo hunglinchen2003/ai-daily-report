@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 新聞與 GitHub 每日快報</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="docs/style.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">⚡</span>
+        <div>
+          <h1 data-i18n="brandTitle">AI 新聞與 GitHub 日報</h1>
+          <p class="subtitle" data-i18n="brandSubtitle">每日清晨 02:00 自動收集・本機 Ollama 深度統整</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="control-group">
+          <label for="date-select" class="sr-only" data-i18n="selectDate">選擇日期</label>
+          <select id="date-select" class="select-input" title="切換歷史日報"></select>
+        </div>
+
+        <div class="control-group search-wrap">
+          <input
+            id="search-input"
+            type="search"
+            class="search-input"
+            placeholder="搜尋專案、語言或新聞..."
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="lang-switch" role="group" aria-label="語言切換">
+          <button id="lang-zh" class="lang-btn active" type="button" data-ui-lang="zh">中文</button>
+          <button id="lang-en" class="lang-btn" type="button" data-ui-lang="en">EN</button>
+        </div>
+
+        <button id="theme-toggle" class="icon-btn" type="button" title="切換深色／淺色模式" aria-label="切換深色或淺色模式">
+          ☀️
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="status-banner" class="status-banner hidden"></section>
+
+    <!-- 統計摘要卡片 -->
+    <section class="stats-grid" aria-label="本日統計">
+      <div class="stat-card">
+        <span class="stat-label" data-i18n="statDate">日報日期</span>
+        <strong id="stat-date" class="stat-value">—</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label" data-i18n="statRepos">GitHub 新星專案</span>
+        <strong id="stat-repos" class="stat-value">—</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label" data-i18n="statStars">專案累積星星數</span>
+        <strong id="stat-stars" class="stat-value">—</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label" data-i18n="statNews">收錄 AI 新聞</span>
+        <strong id="stat-news" class="stat-value">—</strong>
+      </div>
+    </section>
+
+    <!-- Ollama 每日整合簡報 -->
+    <section class="card briefing-card">
+      <div class="section-header">
+        <div>
+          <span class="pill pill-accent" data-i18n="briefingPill">Ollama 整合簡報</span>
+          <h2 data-i18n="briefingTitle">每日 AI 趨勢與重點速覽</h2>
+        </div>
+        <span id="meta-model" class="meta-chip">模型載入中...</span>
+      </div>
+      <div id="briefing-content" class="briefing-body">
+        <p class="muted" data-i18n="loadingBriefing">正在載入今日整合報告...</p>
+      </div>
+    </section>
+
+    <!-- GitHub 最新高星開源專案 -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="pill pill-star" data-i18n="reposPill">GitHub 熱門新星</span>
+          <h2 data-i18n="reposTitle">最新高星開源軟體精選</h2>
+        </div>
+        <span id="repo-count-label" class="meta-chip">0 個專案</span>
+      </div>
+      <div id="repos-grid" class="repos-grid"></div>
+    </section>
+
+    <!-- AI 焦點新聞 -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <span class="pill pill-news" data-i18n="newsPill">AI 焦點雷達</span>
+          <h2 data-i18n="newsTitle">今日 AI 焦點新聞</h2>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="新聞來源篩選">
+          <button class="tab-btn active" data-lang="all" data-i18n="tabAll" type="button">全部</button>
+          <button class="tab-btn" data-lang="zh" data-i18n="tabZh" type="button">中文媒體</button>
+          <button class="tab-btn" data-lang="en" data-i18n="tabEn" type="button">國際媒體</button>
+        </div>
+      </div>
+      <div id="news-list" class="news-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span id="footer-updated">資料更新時間：—</span>
+      <span data-i18n="footerPowered">由 Python + 本機 Ollama + GitHub Pages 自動建置</span>
+    </div>
+  </footer>
+
+  <script>window.AI_DAILY_DATA_BASE = "docs/data";</script>
+  <script src="docs/app.js"></script>
+</body>
+</html>
