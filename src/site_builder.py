@@ -20,6 +20,7 @@ def build_daily_data(
     news: list[dict[str, Any]],
     briefing: str,
     ollama_model: str,
+    briefing_en: str = "",
 ) -> Path:
     """將每日收集與摘要結果輸出為 JSON，並更新歷史索引 index.json。"""
     data_dir.mkdir(parents=True, exist_ok=True)
@@ -36,6 +37,7 @@ def build_daily_data(
         "generated_at": datetime.now(TAIPEI_TZ).isoformat(timespec="seconds"),
         "model": ollama_model,
         "briefing": briefing,
+        "briefing_en": briefing_en,
         "stats": {
             "repo_count": len(cleaned_repos),
             "news_count": len(news),

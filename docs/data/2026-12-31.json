@@ -1,12 +1,13 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T07:01:37+08:00",
+  "generated_at": "2026-12-31T07:05:27+08:00",
   "model": "qwen3:30b",
-  "briefing": "【今日 AI 趨勢快評】  \nGitHub 高星專案聚焦 AI 工具跨平台整合與系統效能優化，如 Windows 11 面板與高效 Android 模擬器；企業導入 AI 後效益難量化，2027 年將面臨數位勞動力生存關卡；巨頭糾紛加劇，SpaceX 與 Anthropic 事件引發市場波動，Google 遭駭事件更凸顯模型安全隱憂。  \n\n【GitHub 新星精選】  \n• **fursonek/smooth** (13156 stars) – Windows 11 專用標籤列、主面板與視窗切換工具，Rust 寫成提升系統效能。  \n• **yetone/alma** (8262 stars) – AI 代理平台與 GUI 客戶端，支援 macOS、Windows、Linux 及行動裝置跨平台操作。  \n• **context-dot-dev/blood-browser** (5503 stars) – 無頭瀏覽器整合 HTML、Markdown、截圖功能，支援 Playwright 等多種工具於單一檔案。  \n• **zhinea/tinydroid** (3610 stars) – 50MB RAM 的 Android 模擬器，無需虛擬機運行 Android 11 應用，跨平台支援。  \n\n【AI 焦點新聞】  \n• SpaceX 股價因 Anthropic 模型存取問題下跌，Musk 證實存取恢復，但員工被切斷存取報導延續影響。  \n• Google 遭駭事件中，Gemini 模型權重是否被竊未明，官方未鬆口引發業界安全擔憂。  \n• 矽谷科技巨頭投資 2.5 億美元於腦機介面新創，加速人腦融合 AI 技術商業化。  \n• AI 五巨頭將於 2027 年 2 月出席美國國會聽證會，討論 AI 監管框架與倫理議題。  \n• SpaceX 被曝使用 Claude 訓練 Grok 模型，導致 Anthropic 合作關係緊張，引發抄襲爭議。",
+  "briefing": "【今日 AI 趨勢快評】  \n今日 GitHub 高星專案凸顯 Rust 與 C 語言在效能優化上的突破，如 Windows 桌面替代方案與跨平台 AI 代理工具；企業 AI 投資效益受質疑，Anthropic 事件引發 SpaceX 股價波動，反映產業對 AI 商業化落地的嚴肅檢視，開發者正積極打造低資源消耗的高效能工具以提升用戶體驗。  \n\n【GitHub 新星精選】  \n**fursonek/smooth** (13,157 stars)：Windows 11 原生 Rust 桌面替代方案，整合任務列、開始選單與視窗切換，無需瀏覽器引擎或後台服務。  \n**yetone/alma** (8,262 stars)：跨平台 AI 代理管理工具，支援 Claude、Codex 等多模型代理，提供聊天界面與本地記憶，無需編譯即可安裝。  \n**anomalyco/bloodshot** (7,691 stars)：程式導向電影工作室，整合 3D 建模、路徑追蹤與音訊混音，編譯為單一 5MB 原生二進位檔，無外部依賴。  \n\n【AI 焦點新聞】  \n• **SpaceX Anthropic 接入恢復**：Elon Musk 證實 SpaceX 恢復 Anthropic 模型存取，結束爭議。  \n• **SpaceX 股價受挫**：報告指員工被切斷 Anthropic 模型存取，導致 SpaceX 股價下滑。  \n• **腦機介面獲巨額投資**：矽谷科技巨頭押注人腦融合 AI，腦機介面新創獲 2.5 億美元 funding。  \n• **Anthropic 遭駭事件**：消息來源稱 Anthropic 與 Google AI 遭駭事件時間相近，遭未遂駭客攻擊。  \n• **Google Gemini 安全疑慮**：Gemini 模型權重是否被竊未明，官方未鬆口，潛在損失待估。",
+  "briefing_en": "[Today's AI Trend Summary]  \n• Rust and C language projects on GitHub highlight performance breakthroughs, including a Windows desktop alternative and cross-platform AI agents.  \n• Enterprise AI ROI faces scrutiny as the Anthropic incident triggers SpaceX stock volatility, signaling industry-wide seriousness about AI commercialization.  \n• Developers prioritize low-resource, high-efficiency tools to enhance user experience amid growing demand for optimized AI solutions.  \n\n[Top New GitHub Projects]  \n• **fursonek/smooth** (13,157 stars): Native Rust Windows 11 desktop alternative integrating taskbar, Start menu, and window switching—no browser engine or background services required.  \n• **yetone/alma** (8,262 stars): Cross-platform AI proxy manager supporting Claude, Codex, and more with chat interface and local memory—install without compilation.  \n• **anomalyco/bloodshot** (7,691 stars): Code-driven film studio compiling 3D modeling, ray tracing, and audio mixing into a single 5MB native binary—zero external dependencies.  \n\n[Top AI News]  \n• **SpaceX restores Anthropic model access** after dispute, with Elon Musk confirming resolution.  \n• **SpaceX stock dips** as reports reveal employee model access cuts, directly impacting market value.  \n• **Brain-computer interface startup secures $250M** from Silicon Valley giants betting on AI-brain fusion.  \n• **Anthropic faces suspected cyberattack** coinciding with Google AI breach reports—unsuccessful attempt confirmed.  \n• **Google Gemini security concerns** persist as model weights’ potential theft remains unaddressed by official channels.",
   "stats": {
     "repo_count": 8,
     "news_count": 12,
-    "total_stars": 47543
+    "total_stars": 47550
   },
   "repos": [
     {
@@ -14,16 +15,17 @@
       "full_name": "fursonek/smooth",
       "html_url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "stars": 13156,
+      "stars": 13157,
       "forks": 1433,
       "language": "Rust",
       "topics": [],
       "created_at": "2026-12-24T22:29:12Z",
-      "updated_at": "2026-12-30T22:59:18Z",
+      "updated_at": "2026-12-30T23:03:06Z",
       "default_branch": "main",
       "owner_avatar": "https://avatars.githubusercontent.com/u/47711797?v=4",
       "category": "全站熱門",
-      "ai_intro": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+      "ai_intro": "Windows 11 的原生 Rust 桌面替代方案，整合任務列、開始選單與視窗切換功能，以玻璃島浮動列提供直觀操作體驗，無需瀏覽器引擎或後台服務。",
+      "ai_intro_en": "A native Rust desktop alternative for Windows 11, integrating taskbar, Start menu, and window switching with a glass island floating bar for intuitive interaction, requiring no browser engine or background services."
     },
     {
       "name": "alma",
@@ -39,7 +41,8 @@
       "default_branch": "main",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
       "category": "AI 焦點",
-      "ai_intro": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+      "ai_intro": "跨平台 AI 代理管理工具，支援 macOS、Windows、Linux 及行動裝置，整合 Claude、Codex 等多模型代理，提供聊天界面與本地記憶功能，無需編譯即可安裝使用。",
+      "ai_intro_en": "A cross-platform AI agent harness supporting macOS, Windows, Linux, and mobile devices, integrating multiple models like Claude and Codex with a chat interface and local memory, ready to use without compilation."
     },
     {
       "name": "bloodshot",
@@ -55,14 +58,15 @@
       "default_branch": "dev",
       "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
       "category": "全站熱門",
-      "ai_intro": "A code-first film studio written in Blood"
+      "ai_intro": "程式導向的電影工作室，以 Blood 語言編寫，整合 3D 建模、路徑追蹤與音訊混音，編譯為單一 5MB 原生二進位檔，無需外部依賴。",
+      "ai_intro_en": "A code-first film studio written in Blood, integrating 3D modeling, path tracing, and audio mixing into a single 5MB native binary with no external dependencies."
     },
     {
       "name": "blood-browser",
       "full_name": "context-dot-dev/blood-browser",
       "html_url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "stars": 5503,
+      "stars": 5504,
       "forks": 430,
       "language": "JavaScript",
       "topics": [
@@ -78,18 +82,19 @@
         "web-scraping"
       ],
       "created_at": "2026-12-25T22:36:33Z",
-      "updated_at": "2026-12-30T23:00:24Z",
+      "updated_at": "2026-12-30T23:03:33Z",
       "default_branch": "main",
       "owner_avatar": "https://avatars.githubusercontent.com/u/168444613?v=4",
       "category": "AI 焦點",
-      "ai_intro": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+      "ai_intro": "以 Blood 語言從零開發的無頭瀏覽器，整合 HTML、Markdown 與截圖功能，支援自動化爬取，單檔案 26MB 且無 Chromium 內建。",
+      "ai_intro_en": "A headless browser written from scratch in Blood, integrating HTML, Markdown, and screenshot capabilities for automation, packaged as a single 26MB file without Chromium."
     },
     {
       "name": "tinydroid",
       "full_name": "zhinea/tinydroid",
       "html_url": "https://github.com/zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "stars": 3610,
+      "stars": 3612,
       "forks": 402,
       "language": "Rust",
       "topics": [
@@ -105,18 +110,19 @@
         "webassembly"
       ],
       "created_at": "2026-12-28T04:20:34Z",
-      "updated_at": "2026-12-30T23:00:53Z",
+      "updated_at": "2026-12-30T23:04:13Z",
       "default_branch": "main",
       "owner_avatar": "https://avatars.githubusercontent.com/u/79736504?v=4",
       "category": "全站熱門",
-      "ai_intro": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
+      "ai_intro": "50MB 記憶體的 Android 模擬器，無虛擬機直接執行 Android 11 應用，支援 Windows、Linux 及瀏覽器，記憶體使用量僅為 Android Studio 模擬器的 0.2%。",
+      "ai_intro_en": "A 50MB RAM Android emulator running Android 11 apps without a VM, supporting Windows, Linux, and browser, using 0.2% of the memory required by Android Studio's emulator."
     },
     {
       "name": "LiteloaderCC",
       "full_name": "LiteLoaderCC/LiteloaderCC",
       "html_url": "https://github.com/LiteLoaderCC/LiteloaderCC",
       "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-      "stars": 3358,
+      "stars": 3359,
       "forks": 324,
       "language": "JavaScript",
       "topics": [
@@ -130,11 +136,12 @@
         "reverse-enginnering"
       ],
       "created_at": "2026-12-23T04:35:10Z",
-      "updated_at": "2026-12-30T23:00:57Z",
+      "updated_at": "2026-12-30T23:02:59Z",
       "default_branch": "main",
       "owner_avatar": "https://avatars.githubusercontent.com/u/373443172?v=4",
       "category": "AI 焦點",
-      "ai_intro": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
+      "ai_intro": "輕量級 Claude Code 桌面端插件框架，內建反檢測機制，專為突破 Claude 桌面端限制設計，支援多平台擴充功能。",
+      "ai_intro_en": "A lightweight plugin framework for Claude Code desktop, featuring anti-detection mechanisms to bypass Claude desktop restrictions, with multi-platform extension support."
     },
     {
       "name": "PocketNT",
@@ -164,23 +171,25 @@
       "default_branch": "main",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1665109?v=4",
       "category": "全站熱門",
-      "ai_intro": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
+      "ai_intro": "在 Android 上原生執行 Windows 程式，支援 ARM64 原生執行與 x86 程式透過 Windows 內建翻譯器執行，無需虛擬機的使用者模式 NT 核心。",
+      "ai_intro_en": "A user-mode NT kernel enabling native ARM64 execution and x86 translation for Windows apps on Android, requiring no virtual machine."
     },
     {
       "name": "Droidmony",
       "full_name": "NarYuki/Droidmony",
       "html_url": "https://github.com/NarYuki/Droidmony",
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-      "stars": 2652,
+      "stars": 2654,
       "forks": 246,
       "language": "Kotlin",
       "topics": [],
       "created_at": "2026-12-28T08:05:24Z",
-      "updated_at": "2026-12-30T22:47:06Z",
+      "updated_at": "2026-12-30T23:03:46Z",
       "default_branch": "main",
       "owner_avatar": "https://avatars.githubusercontent.com/u/119187792?v=4",
       "category": "全站熱門",
-      "ai_intro": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
+      "ai_intro": "在 ARM64 Android 手機上無 Root、無虛擬機執行 HarmonyOS 的應用，直接利用手機 CPU 執行，支援多款旗艦機型。",
+      "ai_intro_en": "An app running HarmonyOS on ARM64 Android phones without root or VM, directly utilizing the phone's CPU for execution, supporting multiple flagship devices."
     }
   ],
   "news": [
@@ -191,7 +200,11 @@
       "lang": "zh",
       "published_at": "2026-12-30T22:03:34+00:00",
       "summary": "企業花大錢導入 AI，卻不知道到底賺了沒？2027 年揭開數位勞動力的三大生存關卡 CIO Taiwan",
-      "score": 0
+      "score": 0,
+      "title_zh": "企業花大錢導入 AI，卻不知道到底賺了沒？2027 年揭開數位勞動力的三大生存關卡 - CIO Taiwan",
+      "summary_zh": "企業花大錢導入 AI，卻不知道到底賺了沒？2027 年揭開數位勞動力的三大生存關卡 CIO Taiwan",
+      "title_en": "企業花大錢導入 AI，卻不知道到底賺了沒？2027 年揭開數位勞動力的三大生存關卡 - CIO Taiwan",
+      "summary_en": "企業花大錢導入 AI，卻不知道到底賺了沒？2027 年揭開數位勞動力的三大生存關卡 CIO Taiwan"
     },
     {
       "title": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute - Bloomberg",
@@ -200,7 +213,11 @@
       "lang": "en",
       "published_at": "2026-12-30T20:49:05+00:00",
       "summary": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute Bloomberg",
-      "score": 0
+      "score": 0,
+      "title_zh": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute - Bloomberg",
+      "summary_zh": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute Bloomberg",
+      "title_en": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute - Bloomberg",
+      "summary_en": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute Bloomberg"
     },
     {
       "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
@@ -209,7 +226,11 @@
       "lang": "en",
       "published_at": "2026-12-30T20:34:00+00:00",
       "summary": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models Investor's Business Daily",
-      "score": 0
+      "score": 0,
+      "title_zh": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
+      "summary_zh": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models Investor's Business Daily",
+      "title_en": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
+      "summary_en": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models Investor's Business Daily"
     },
     {
       "title": "矽谷科技巨頭押注人腦融合AI 腦機介面新創獲2.5億美元投資 - Yahoo股市",
@@ -218,7 +239,11 @@
       "lang": "zh",
       "published_at": "2026-12-30T20:02:23+00:00",
       "summary": "矽谷科技巨頭押注人腦融合AI 腦機介面新創獲2.5億美元投資 Yahoo股市",
-      "score": 0
+      "score": 0,
+      "title_zh": "矽谷科技巨頭押注人腦融合AI 腦機介面新創獲2.5億美元投資 - Yahoo股市",
+      "summary_zh": "矽谷科技巨頭押注人腦融合AI 腦機介面新創獲2.5億美元投資 Yahoo股市",
+      "title_en": "矽谷科技巨頭押注人腦融合AI 腦機介面新創獲2.5億美元投資 - Yahoo股市",
+      "summary_en": "矽谷科技巨頭押注人腦融合AI 腦機介面新創獲2.5億美元投資 Yahoo股市"
     },
     {
       "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario - The Motley Fool",
@@ -227,7 +252,11 @@
       "lang": "en",
       "published_at": "2026-12-30T20:00:02+00:00",
       "summary": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario The Motley Fool",
-      "score": 0
+      "score": 0,
+      "title_zh": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario - The Motley Fool",
+      "summary_zh": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario The Motley Fool",
+      "title_en": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario - The Motley Fool",
+      "summary_en": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario The Motley Fool"
     },
     {
       "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters",
@@ -236,7 +265,11 @@
       "lang": "en",
       "published_at": "2026-12-30T19:59:09+00:00",
       "summary": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says Reuters",
-      "score": 0
+      "score": 0,
+      "title_zh": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters",
+      "summary_zh": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says Reuters",
+      "title_en": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters",
+      "summary_en": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says Reuters"
     },
     {
       "title": "Google遭駭真正損失恐尚未浮現！Gemini模型權重有沒有被偷？官方至今不鬆口 - 鉅亨網",
@@ -245,7 +278,11 @@
       "lang": "zh",
       "published_at": "2026-12-30T19:23:18+00:00",
       "summary": "Google遭駭真正損失恐尚未浮現！Gemini模型權重有沒有被偷？官方至今不鬆口 鉅亨網",
-      "score": 0
+      "score": 0,
+      "title_zh": "Google遭駭真正損失恐尚未浮現！Gemini模型權重有沒有被偷？官方至今不鬆口 - 鉅亨網",
+      "summary_zh": "Google遭駭真正損失恐尚未浮現！Gemini模型權重有沒有被偷？官方至今不鬆口 鉅亨網",
+      "title_en": "Google遭駭真正損失恐尚未浮現！Gemini模型權重有沒有被偷？官方至今不鬆口 - 鉅亨網",
+      "summary_en": "Google遭駭真正損失恐尚未浮現！Gemini模型權重有沒有被偷？官方至今不鬆口 鉅亨網"
     },
     {
       "title": "AI五巨頭2月將出席美國聽證會| 全球財經| 全球 - UDN",
@@ -254,7 +291,11 @@
       "lang": "zh",
       "published_at": "2026-12-30T19:13:55+00:00",
       "summary": "AI五巨頭2月將出席美國聽證會| 全球財經| 全球 UDN",
-      "score": 0
+      "score": 0,
+      "title_zh": "AI五巨頭2月將出席美國聽證會| 全球財經| 全球 - UDN",
+      "summary_zh": "AI五巨頭2月將出席美國聽證會| 全球財經| 全球 UDN",
+      "title_en": "AI五巨頭2月將出席美國聽證會| 全球財經| 全球 - UDN",
+      "summary_en": "AI五巨頭2月將出席美國聽證會| 全球財經| 全球 UDN"
     },
     {
       "title": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward. - Barron's",
@@ -263,7 +304,11 @@
       "lang": "en",
       "published_at": "2026-12-30T19:04:00+00:00",
       "summary": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward. Barron's",
-      "score": 0
+      "score": 0,
+      "title_zh": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward. - Barron's",
+      "summary_zh": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward. Barron's",
+      "title_en": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward. - Barron's",
+      "summary_en": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward. Barron's"
     },
     {
       "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
@@ -272,7 +317,11 @@
       "lang": "en",
       "published_at": "2026-12-30T18:35:08+00:00",
       "summary": "How Elon Musk Copied Anthropic’s A.I. and Got Caught The New York Times",
-      "score": 0
+      "score": 0,
+      "title_zh": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
+      "summary_zh": "How Elon Musk Copied Anthropic’s A.I. and Got Caught The New York Times",
+      "title_en": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
+      "summary_en": "How Elon Musk Copied Anthropic’s A.I. and Got Caught The New York Times"
     },
     {
       "title": "Google says the Gemini hack was material. It hasn’t said why - CNBC",
@@ -281,7 +330,11 @@
       "lang": "en",
       "published_at": "2026-12-30T17:20:35+00:00",
       "summary": "Google says the Gemini hack was material. It hasn’t said why CNBC",
-      "score": 0
+      "score": 0,
+      "title_zh": "Google says the Gemini hack was material. It hasn’t said why - CNBC",
+      "summary_zh": "Google says the Gemini hack was material. It hasn’t said why CNBC",
+      "title_en": "Google says the Gemini hack was material. It hasn’t said why - CNBC",
+      "summary_en": "Google says the Gemini hack was material. It hasn’t said why CNBC"
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -290,7 +343,11 @@
       "lang": "en",
       "published_at": "2026-12-30T15:27:00+00:00",
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "score": 0
+      "score": 0,
+      "title_zh": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary_zh": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "title_en": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary_en": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
     }
   ]
 }

@@ -11,7 +11,11 @@ from src.config import DATA_DIR, LOGS_DIR, PROJECT_ROOT, get_settings
 from src.git_publisher import publish_to_github
 from src.github_fetcher import fetch_top_new_github_repos
 from src.news_fetcher import fetch_ai_news
-from src.ollama_summarizer import OllamaSummarizer, build_fallback_briefing
+from src.ollama_summarizer import (
+    OllamaSummarizer,
+    build_fallback_briefing,
+    build_fallback_briefing_en,
+)
 from src.site_builder import build_daily_data
 from src.telegram_sender import send_telegram_report
 
@@ -74,12 +78,19 @@ def main() -> int:
     # 2. 收集 AI 相關新聞
     news = fetch_ai_news(top_n=settings.news_top_n)
 
-    # 3. 本機 Ollama 撰寫專案中文介紹與整合簡短報告
+    # 3. 本機 Ollama 撰寫雙語專案介紹、新聞翻譯與整合簡短報告
     if args.skip_ollama:
         logger.info("已指定 --skip-ollama，使用備援摘要模式。")
         for r in repos:
             r["ai_intro"] = r.get("description") or "暫無簡介"
+            r["ai_intro_en"] = r.get("description") or "No description"
+        for n in news:
+            n["title_zh"] = n["title"]
+            n["summary_zh"] = n.get("summary", "")
+            n["title_en"] = n["title"]
+            n["summary_en"] = n.get("summary", "")
         briefing = build_fallback_briefing(report_date, repos, news)
+        briefing_en = build_fallback_briefing_en(report_date, repos, news)
         model_label = f"{settings.ollama_model} (skipped)"
     else:
         summarizer = OllamaSummarizer(
@@ -88,7 +99,8 @@ def main() -> int:
             timeout=settings.ollama_timeout,
         )
         repos = summarizer.enrich_github_intros(repos)
-        briefing = summarizer.generate_daily_briefing(report_date, repos, news)
+        news = summarizer.enrich_news_translations(news)
+        briefing, briefing_en = summarizer.generate_daily_briefing(report_date, repos, news)
         model_label = settings.ollama_model
 
     # 4. 更新 GitHub Pages 靜態網站資料
@@ -98,6 +110,7 @@ def main() -> int:
         repos=repos,
         news=news,
         briefing=briefing,
+        briefing_en=briefing_en,
         ollama_model=model_label,
     )
     logger.info("WebUI 資料已更新：%s", daily_json)
