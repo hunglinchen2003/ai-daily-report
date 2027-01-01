@@ -88,6 +88,35 @@
       </div>
     </section>
 
+    <!-- 每日 10 頁投影片簡報 -->
+    <section id="slides-section" class="card slides-card">
+      <div class="section-header">
+        <div>
+          <span class="pill pill-slide" data-i18n="slidesPill">每日 10 頁簡報</span>
+          <h2 data-i18n="slidesTitle">AI 日報重點投影片（標題・左文右圖・下附出處）</h2>
+        </div>
+        <div class="slides-actions">
+          <a id="pptx-download" class="action-btn action-btn-primary hidden" href="#" download>
+            ⬇ <span data-i18n="downloadPptx">下載 10 頁 PPTX</span>
+          </a>
+          <button id="slide-fullscreen" class="action-btn" type="button">
+            ⛶ <span data-i18n="fullscreenBtn">全螢幕播放</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="slide-stage-wrap" class="slide-stage-wrap">
+        <div id="slide-stage" class="slide-stage">
+          <p class="muted" data-i18n="loadingSlides">正在載入投影片...</p>
+        </div>
+        <div class="slide-nav-bar">
+          <button id="slide-prev" class="nav-btn" type="button">← <span data-i18n="prevSlide">上一頁</span></button>
+          <div id="slide-dots" class="slide-dots" aria-label="投影片頁碼"></div>
+          <button id="slide-next" class="nav-btn" type="button"><span data-i18n="nextSlide">下一頁</span> →</button>
+        </div>
+      </div>
+    </section>
+
     <!-- GitHub 最新高星開源專案 -->
     <section class="section-block">
       <div class="section-header">
@@ -124,7 +153,10 @@
     </div>
   </footer>
 
-  <script>window.AI_DAILY_DATA_BASE = "docs/data";</script>
+  <script>
+    window.AI_DAILY_DOCS_BASE = "docs";
+    window.AI_DAILY_DATA_BASE = "docs/data";
+  </script>
   <script src="docs/app.js"></script>
 </body>
 </html>

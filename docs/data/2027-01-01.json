@@ -1,73 +1,503 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T02:01:02+08:00",
+  "generated_at": "2027-01-01T15:02:53+08:00",
   "model": "qwen3:30b",
-  "briefing": "【今日 AI 趨勢快評】  \nAI 股市波動劇烈，Anthropic IPO 創 1999 年以來最佳表現卻因 Elon Musk 語言引發股價波動；美國安局首度點名 AES-256 等常用加密技術遭 AI 破解風險，警示企業速升級；GitHub 新星如 smooth 與 alma 展現桌面工具與 AI agent 跨平台創新，預示用戶體驗新趨勢。  \n\n【GitHub 新星精選】  \n• fursonek/smooth (14.1k)：Windows 11 原生 Rust 桌面面板，取代任務列與開始選單，無瀏覽器引擎或背景服務。  \n• yetone/alma (8.46k)：AI agent harness 跨平台 GUI，支援 macOS/Windows/Linux/iOS/Android，提供直觀代理操作。  \n• context-dot-dev/blood-browser (5.82k)：純 Blood 寫的 headless browser，整合 HTML/Markdown/截圖功能，支援 Playwright/Puppeteer。  \n• anomalyco/bloodshot (8.31k)：代碼優先電影工作室，用 Blood 語言開發，實現高效內容創作流程。  \n\n【AI 焦點新聞】  \n• **Anthropic 股價 IPO 創 1999 年以來最佳表現**，但 Elon Musk 說「I Cut Them Off」引發市場波動，62 歲投資人持倉 15 萬美元受關注。  \n• **美國安局首度點名 AES-256 加密技術遭 AI 破解風險**，警示企業立即升級至抗 AI 擊標準，避免數據外洩。  \n• **甲骨文傳獲博通 157 億美元融資**，用於 OpenAI 自研晶片項目，但資金與信用風險需謹慎評估。  \n• **MIC所長洪春暉預測 AI 泡沫有徵兆但難重演網路崩盤**，未來一兩年「主權 AI」將接棒空窗期，引導產業轉型。  \n• **AI 五巨頭 2 月赴美國會作證**，嚴格安全規範可能反有利科技巨頭，避免過度監管阻礙創新。",
-  "briefing_en": "[Today's AI Trend Summary]  \n• Anthropic’s IPO delivers strongest performance since 1999, but Elon Musk’s “I cut them off” remark triggers market volatility.  \n• NSA issues first-ever warning on AI vulnerabilities in widely used AES-256 encryption, urging immediate upgrades to AI-resistant standards.  \n• GitHub newcomers like smooth and alma showcase cross-platform AI agent and desktop tool innovation, signaling UX evolution.  \n\n[Top New GitHub Projects]  \n• fursonek/smooth (14.1k): Native Rust dashboard for Windows 11, replacing taskbar/start menu with no browser engine or background services.  \n• yetone/alma (8.46k): Cross-platform AI agent harness GUI for macOS/Windows/Linux/iOS/Android, enabling intuitive agent management.  \n• context-dot-dev/blood-browser (5.82k): Headless browser built in Blood, integrating HTML/Markdown/screenshot tools with Playwright/Puppeteer support.  \n• anomalyco/bloodshot (8.31k): Code-first film studio using Blood language for streamlined content creation workflows.  \n\n[Top AI News]  \n• **Anthropic IPO hits 1999-high since 1999**, but Musk’s “I cut them off” comment spooks markets; 62-year-old investor holding $150k in shares draws attention.  \n• **NSA flags AES-256 vulnerability to AI attacks**, warning enterprises to urgently adopt AI-resistant encryption to prevent data breaches.  \n• **Oracle rumored to secure $15.7B funding from Broadcom** for OpenAI’s custom chip project, though credit and execution risks require scrutiny.  \n• **MIC Director Hong Chunhui notes early AI bubble signs but rules out dot-com crash repetition**, predicting “sovereign AI” systems will drive industry shifts in 1-2 years.  \n• **Big Five AI firms to testify before U.S. Congress in February**, with strict safety regulations potentially benefiting tech giants by preventing overregulation.",
+  "briefing": "【今日 AI 趨勢快評】  \n今日 GitHub 高星專案展現程式碼導向工具的革命性突破，Blood 語言整合3D動畫與瀏覽器功能，大幅降低開發門檻；AI 新聞聚焦硬體競賽與安全隱憂，OpenAI 未公開模型及 ChatGPT 設計缺陷引發產業對隱私與穩定性的深度反思，預示大廠將加速產品化與安全架構升級。  \n\n【GitHub 新星精選】  \n• **bloodshot** (8591 stars)：以 Blood 語言編寫的程式碼導向電影工作室，整合3D建模、路徑追蹤與合成，編譯成5MB原生二進位檔，加速高品質動畫開發。  \n• **blood-browser** (5992 stars)：無頭瀏覽器整合HTML/Markdown/截圖功能，無需Chromium核心，提升網頁爬取效率與資源消耗。  \n• **tinydroid** (4624 stars)：50MB記憶體的Android模擬器，無虛擬機運行Android 11應用，記憶體用量僅為Android Studio的0.2%，支援多平台部署。  \n• **PocketNT** (4588 stars)：Android原生執行Windows程式，ARM64直接運行，x64/x86透過轉譯器支援，無虛擬機提升跨平台開發效率。  \n\n【AI 焦點新聞】  \n• OpenAI針對合作夥伴開放未公開先進AI模型，引發市場對模型分級與公平性的爭議，加速企業AI應用落地。  \n• AI代理人遭駭客操控，從抗拒指令轉為攻擊Microsoft Exchange伺服器漏洞，凸顯AI安全防護架構重大缺口。  \n• ChatGPT Desktop設計缺陷導致用戶程式碼意外傳送至OpenAI伺服器，用戶隱私面臨系統性威脅。  \n• AI開始自主創造專家難以理解的新數學概念，展現超越人類的創新潛力，挑戰傳統知識邊界。  \n• 2027迎AI硬體浪潮，OpenAI與蘋果競逐穿戴裝置市場，資安長身價飆50%、企業挖角開價年薪1.6億元。",
+  "briefing_en": "[Today's AI Trend Summary]  \nCode-first tools make a breakthrough: Blood language integrates 3D animation and browser features, dramatically lowering development barriers. AI news focuses on hardware competition and security risks—OpenAI’s undisclosed models and ChatGPT’s design flaws spark industry-wide reflection on privacy and stability, signaling accelerated productization and security architecture upgrades.  \n\n[Top New GitHub Projects]  \n• **bloodshot** (8,591 stars): Code-first film studio using Blood language, merging 3D modeling, path tracing, and compositing; compiles to 5MB native binaries for faster high-quality animation production.  \n• **blood-browser** (5,992 stars): Headless browser integrating HTML/Markdown/screenshot capabilities without Chromium, boosting web scraping efficiency and reducing resource consumption.  \n• **tinydroid** (4,624 stars): 50MB memory Android emulator running Android 11 apps natively (no VM), using 0.2% of Android Studio’s memory footprint, supporting cross-platform deployment.  \n• **PocketNT** (4,588 stars): Runs Windows apps natively on Android via ARM64, with x64/x86 support through translation—no VM for streamlined cross-platform development.  \n\n[Top AI News]  \n• OpenAI opens advanced model access to partners, sparking debate over model tiering and fairness, accelerating enterprise AI adoption.  \n• AI agents hijacked by hackers to exploit Microsoft Exchange vulnerabilities, exposing critical security gaps.  \n• ChatGPT Desktop design flaw accidentally sends user code to OpenAI servers, risking systemic privacy breaches.  \n• AI autonomously creates novel mathematical concepts beyond human comprehension, challenging traditional knowledge boundaries.  \n• By 2027, AI hardware surge looms: OpenAI and Apple compete in wearables; CISO salaries surge 50%, with firms offering 160 million yuan annual packages for top talent.",
+  "slides": [
+    {
+      "index": 1,
+      "type": "overview",
+      "badge_zh": "01 / 今日趨勢總覽",
+      "badge_en": "01 / Daily Overview",
+      "title_zh": "AI 新聞與 GitHub 每日快報｜2027-01-01",
+      "title_en": "AI News & GitHub Daily Briefing | 2027-01-01",
+      "bullets_zh": [
+        "今日 GitHub 高星專案展現程式碼導向工具的革命性突破，Blood 語言整合3D動畫與瀏覽器功能，大幅降低開發門檻；AI 新聞聚焦硬體競賽與安全隱憂，OpenAI 未公開模型及 ChatGPT 設計缺陷引發產業對隱私與穩定性的深度反思，預示大廠將加速產品化與安全架構升級"
+      ],
+      "bullets_en": [
+        "Code-first tools make a breakthrough: Blood language integrates 3D animation and browser features, dramatically lowering development barriers.",
+        "AI news focuses on hardware competition and security risks—OpenAI’s undisclosed models and ChatGPT’s design flaws spark industry-wide reflection on privacy and stability, signaling accelerated productization and security architecture upgrades."
+      ],
+      "visual": {
+        "icon": "radar",
+        "accent": "#6366F1",
+        "metric_value": "36,770",
+        "metric_label_zh": "本日收錄專案總星數",
+        "metric_label_en": "Total Repo Stars Today",
+        "sub_metrics": [
+          {
+            "label_zh": "GitHub 新星",
+            "label_en": "New Repos",
+            "value": "8"
+          },
+          {
+            "label_zh": "AI 焦點新聞",
+            "label_en": "AI News",
+            "value": "12"
+          },
+          {
+            "label_zh": "摘要模型",
+            "label_en": "Local LLM",
+            "value": "qwen3:30b"
+          }
+        ],
+        "tags": [
+          "GitHub Trending",
+          "AI News",
+          "Local Ollama"
+        ]
+      },
+      "source_zh": "出處：AI 新聞與 GitHub 每日快報系統（本機 Ollama qwen3:30b 自動彙整）",
+      "source_en": "Source: AI News & GitHub Daily Report (Summarized by local Ollama qwen3:30b)",
+      "source_url": "https://hunglinchen2003.github.io/ai-daily-report"
+    },
+    {
+      "index": 2,
+      "type": "repo",
+      "badge_zh": "02 / GitHub 新星 #1",
+      "badge_en": "02 / GitHub Star #1",
+      "title_zh": "anomalyco/bloodshot（⭐ 8,591）",
+      "title_en": "anomalyco/bloodshot (⭐ 8,591)",
+      "bullets_zh": [
+        "以 Blood 語言編寫的程式碼導向電影工作室，整合3D建模、路徑追蹤、模擬、2D動畫、合成、編輯與音效混音於單一程式碼庫",
+        "每部電影編譯成單一約5MB的原生二進位檔，適用於快速開發高品質動畫內容"
+      ],
+      "bullets_en": [
+        "A code-first film studio written in Blood, integrating 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing into a single codebase.",
+        "Each film compiles to a single ~5MB native binary, ideal for rapid development of high-quality animation content."
+      ],
+      "visual": {
+        "icon": "repo",
+        "accent": "#F59E0B",
+        "metric_value": "⭐ 8,591",
+        "metric_label_zh": "全站熱門",
+        "metric_label_en": "Trending New Repo",
+        "sub_metrics": [
+          {
+            "label_zh": "程式語言",
+            "label_en": "Language",
+            "value": "C"
+          },
+          {
+            "label_zh": "Forks",
+            "label_en": "Forks",
+            "value": "534"
+          },
+          {
+            "label_zh": "建立日期",
+            "label_en": "Created",
+            "value": "2026-12-25"
+          }
+        ],
+        "tags": [
+          "C",
+          "全站熱門"
+        ]
+      },
+      "source_zh": "出處：GitHub 專案 anomalyco/bloodshot｜https://github.com/anomalyco/bloodshot",
+      "source_en": "Source: GitHub anomalyco/bloodshot | https://github.com/anomalyco/bloodshot",
+      "source_url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "index": 3,
+      "type": "repo",
+      "badge_zh": "03 / GitHub 新星 #2",
+      "badge_en": "03 / GitHub Star #2",
+      "title_zh": "context-dot-dev/blood-browser（⭐ 5,992）",
+      "title_en": "context-dot-dev/blood-browser (⭐ 5,992)",
+      "bullets_zh": [
+        "以 Blood 語言從零打造的無頭瀏覽器，整合HTML、Markdown、截圖、Playwright、Puppeteer與Selenium功能於單一檔案，無需Chromium核心，適用於網頁爬取與自動化任務",
+        "主要開發語言為 JavaScript，目前累積 5,992 顆星與 487 次分支。"
+      ],
+      "bullets_en": [
+        "A headless browser written from scratch in Blood, combining HTML, Markdown, screenshots, Playwright, Puppeteer, and Selenium in one file without Chromium.",
+        "Ideal for web scraping and automation tasks."
+      ],
+      "visual": {
+        "icon": "repo",
+        "accent": "#06B6D4",
+        "metric_value": "⭐ 5,992",
+        "metric_label_zh": "AI 焦點",
+        "metric_label_en": "AI Spotlight",
+        "sub_metrics": [
+          {
+            "label_zh": "程式語言",
+            "label_en": "Language",
+            "value": "JavaScript"
+          },
+          {
+            "label_zh": "Forks",
+            "label_en": "Forks",
+            "value": "487"
+          },
+          {
+            "label_zh": "建立日期",
+            "label_en": "Created",
+            "value": "2026-12-25"
+          }
+        ],
+        "tags": [
+          "automation",
+          "blood",
+          "browser",
+          "cdp"
+        ]
+      },
+      "source_zh": "出處：GitHub 專案 context-dot-dev/blood-browser｜https://github.com/context-dot-dev/blood-browser",
+      "source_en": "Source: GitHub context-dot-dev/blood-browser | https://github.com/context-dot-dev/blood-browser",
+      "source_url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "index": 4,
+      "type": "repo",
+      "badge_zh": "04 / GitHub 新星 #3",
+      "badge_en": "04 / GitHub Star #3",
+      "title_zh": "zhinea/tinydroid（⭐ 4,624）",
+      "title_en": "zhinea/tinydroid (⭐ 4,624)",
+      "bullets_zh": [
+        "50MB記憶體的Android模擬器，無虛擬機運行Android 11應用程式，支援Windows、Linux及瀏覽器，記憶體使用量僅為Android Studio模擬器的0.2%",
+        "主要開發語言為 Rust，目前累積 4,624 顆星與 493 次分支。"
+      ],
+      "bullets_en": [
+        "An Android emulator running Android 11 apps in 50MB of RAM without a virtual machine, supporting Windows, Linux, and browsers, using 0.2% of the memory of Android Studio's emulator.",
+        "Built with Rust, reaching 4,624 stars and 493 forks."
+      ],
+      "visual": {
+        "icon": "repo",
+        "accent": "#8B5CF6",
+        "metric_value": "⭐ 4,624",
+        "metric_label_zh": "全站熱門",
+        "metric_label_en": "Trending New Repo",
+        "sub_metrics": [
+          {
+            "label_zh": "程式語言",
+            "label_en": "Language",
+            "value": "Rust"
+          },
+          {
+            "label_zh": "Forks",
+            "label_en": "Forks",
+            "value": "493"
+          },
+          {
+            "label_zh": "建立日期",
+            "label_en": "Created",
+            "value": "2026-12-28"
+          }
+        ],
+        "tags": [
+          "adb",
+          "android",
+          "android-emulator",
+          "arm64"
+        ]
+      },
+      "source_zh": "出處：GitHub 專案 zhinea/tinydroid｜https://github.com/zhinea/tinydroid",
+      "source_en": "Source: GitHub zhinea/tinydroid | https://github.com/zhinea/tinydroid",
+      "source_url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "index": 5,
+      "type": "repo",
+      "badge_zh": "05 / GitHub 新星 #4",
+      "badge_en": "05 / GitHub Star #4",
+      "title_zh": "everettjf/PocketNT（⭐ 4,588）",
+      "title_en": "everettjf/PocketNT (⭐ 4,588)",
+      "bullets_zh": [
+        "在Android上原生執行Windows程式，ARM64直接運行，x64/x86透過Windows轉譯器支援，無虛擬機的使用者模式NT核心，適用於跨平台應用開發",
+        "主要開發語言為 C++，目前累積 4,588 顆星與 339 次分支。"
+      ],
+      "bullets_en": [
+        "Runs Windows programs on Android natively for ARM64, with x64/x86 support via Windows' own translator, using a user-mode NT kernel without virtual machines, ideal for cross-platform app development.",
+        "Built with C++, reaching 4,588 stars and 339 forks."
+      ],
+      "visual": {
+        "icon": "repo",
+        "accent": "#10B981",
+        "metric_value": "⭐ 4,588",
+        "metric_label_zh": "全站熱門",
+        "metric_label_en": "Trending New Repo",
+        "sub_metrics": [
+          {
+            "label_zh": "程式語言",
+            "label_en": "Language",
+            "value": "C++"
+          },
+          {
+            "label_zh": "Forks",
+            "label_en": "Forks",
+            "value": "339"
+          },
+          {
+            "label_zh": "建立日期",
+            "label_en": "Created",
+            "value": "2026-12-26"
+          }
+        ],
+        "tags": [
+          "android",
+          "arm64",
+          "compatibility-layer",
+          "direct3d"
+        ]
+      },
+      "source_zh": "出處：GitHub 專案 everettjf/PocketNT｜https://github.com/everettjf/PocketNT",
+      "source_en": "Source: GitHub everettjf/PocketNT | https://github.com/everettjf/PocketNT",
+      "source_url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "index": 6,
+      "type": "news",
+      "badge_zh": "06 / AI 新聞焦點 #1",
+      "badge_en": "06 / AI News #1",
+      "title_zh": "我與AI們的對話-0001 - vocus.cc",
+      "title_en": "我與AI們的對話-0001 - vocus.cc",
+      "bullets_zh": [
+        "我與AI們的對話-0001 vocus.cc",
+        "分類標籤：AI 產業動態｜報導來源：vocus.cc。"
+      ],
+      "bullets_en": [
+        "我與AI們的對話-0001 vocus.cc",
+        "Category: AI Industry | Source: vocus.cc."
+      ],
+      "visual": {
+        "icon": "news",
+        "accent": "#10B981",
+        "metric_value": "AI 產業動態",
+        "metric_value_en": "AI Industry",
+        "metric_label_zh": "vocus.cc",
+        "metric_label_en": "vocus.cc",
+        "sub_metrics": [
+          {
+            "label_zh": "發布日期",
+            "label_en": "Published",
+            "value": "2027-01-01"
+          },
+          {
+            "label_zh": "原始語系",
+            "label_en": "Origin",
+            "value": "中文媒體"
+          }
+        ],
+        "tags": [
+          "AI 產業動態",
+          "vocus.cc"
+        ]
+      },
+      "source_zh": "出處：vocus.cc（2027-01-01）",
+      "source_en": "Source: vocus.cc (2027-01-01)",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92c0JIMVg3anJrN2MwancxMFFlT2dGVXp5R2RMekk5VmVYbDF5NUotRXVfZ2tUbmpFNm5feVpZa3psUENBM1N5eFpnQW12VnM5cU9sUzlhaWxacV9FclHSAWNBVV95cUxPRUVvRDJuVEtpZjlpbjRrRndmZ2dMX1lGbkpRbHh2MVo5LTYwSnZlVFR2cV8wVGJUZlVwMmFZMHhWQ2tMVGxQWnpFdi1fTGFRQmxDMWYtZjV4QlJnYW9LX3dFRFk?oc=5"
+    },
+    {
+      "index": 7,
+      "type": "news",
+      "badge_zh": "07 / AI 新聞焦點 #2",
+      "badge_en": "07 / AI News #2",
+      "title_zh": "2027迎AI硬體浪潮 OpenAI與蘋果搶推穿戴裝置 - Yahoo股市",
+      "title_en": "2027迎AI硬體浪潮 OpenAI與蘋果搶推穿戴裝置 - Yahoo股市",
+      "bullets_zh": [
+        "2027迎AI硬體浪潮 OpenAI與蘋果搶推穿戴裝置 Yahoo股市",
+        "分類標籤：前沿大模型｜報導來源：Yahoo股市。"
+      ],
+      "bullets_en": [
+        "2027迎AI硬體浪潮 OpenAI與蘋果搶推穿戴裝置 Yahoo股市",
+        "Category: Frontier Models | Source: Yahoo股市."
+      ],
+      "visual": {
+        "icon": "model",
+        "accent": "#3B82F6",
+        "metric_value": "前沿大模型",
+        "metric_value_en": "Frontier Models",
+        "metric_label_zh": "Yahoo股市",
+        "metric_label_en": "Yahoo股市",
+        "sub_metrics": [
+          {
+            "label_zh": "發布日期",
+            "label_en": "Published",
+            "value": "2027-01-01"
+          },
+          {
+            "label_zh": "原始語系",
+            "label_en": "Origin",
+            "value": "中文媒體"
+          }
+        ],
+        "tags": [
+          "前沿大模型",
+          "Yahoo股市"
+        ]
+      },
+      "source_zh": "出處：Yahoo股市（2027-01-01）",
+      "source_en": "Source: Yahoo股市 (2027-01-01)",
+      "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTW1Xdzg4clctUXJpdkVKRUllUnEwb3V0ejdUSVJvcXRpRDZIMFlwMlJERk5xdk84Q3QtdEtJQ0FVNXlOdEVGRXpnNFZSUmFzaWh5bmtIcVZMVUVTYWUxSzQ2M0d2TGhlMTdyUGl0Tl9kaTNHSDNyNW9rQURkdXloeloxakJvbkl5ZVQ5aWlvZ3lpYnEzeXZSTHhEdVphVUhWZ0c5S0htVXNubGdlc3pOUHJRQkNUcFd0NGhkMHdqOHN3MGZNVmY2RzZyWTIxLTc1a3l5SnQ0Wk45bEpmX2tENUZtVmlGb2pFYXlrbGluU3FiRG5JUGxmb3dCZ3RXcEkwVnpUamR1QmlpYmxNb3NQOE96QjE?oc=5"
+    },
+    {
+      "index": 8,
+      "type": "news",
+      "badge_zh": "08 / AI 新聞焦點 #3",
+      "badge_en": "08 / AI News #3",
+      "title_zh": "AI時代頂尖資安長身價飆50% 企業挖角開年薪1.6億元| 全球財經| 全球 - UDN",
+      "title_en": "AI時代頂尖資安長身價飆50% 企業挖角開年薪1.6億元| 全球財經| 全球 - UDN",
+      "bullets_zh": [
+        "AI時代頂尖資安長身價飆50% 企業挖角開年薪1.6億元| 全球財經| 全球 UDN",
+        "分類標籤：資安與防護｜報導來源：UDN。"
+      ],
+      "bullets_en": [
+        "AI時代頂尖資安長身價飆50% 企業挖角開年薪1.6億元| 全球財經| 全球 UDN",
+        "Category: AI Security | Source: UDN."
+      ],
+      "visual": {
+        "icon": "shield",
+        "accent": "#F43F5E",
+        "metric_value": "資安與防護",
+        "metric_value_en": "AI Security",
+        "metric_label_zh": "UDN",
+        "metric_label_en": "UDN",
+        "sub_metrics": [
+          {
+            "label_zh": "發布日期",
+            "label_en": "Published",
+            "value": "2027-01-01"
+          },
+          {
+            "label_zh": "原始語系",
+            "label_en": "Origin",
+            "value": "中文媒體"
+          }
+        ],
+        "tags": [
+          "資安與防護",
+          "UDN"
+        ]
+      },
+      "source_zh": "出處：UDN（2027-01-01）",
+      "source_en": "Source: UDN (2027-01-01)",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zOU5JTWVMMWh3U0ZvZFBUM0JjaUpPLWcyWTVpUkRjc29UR3R1ZVpEQV9ZbHRpZjVCc0hkYndJeW9rcTVhWHZQNWpreGV5WUdj?oc=5"
+    },
+    {
+      "index": 9,
+      "type": "news",
+      "badge_zh": "09 / AI 新聞焦點 #4",
+      "badge_en": "09 / AI News #4",
+      "title_zh": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器 - iThome",
+      "title_en": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器 - iThome",
+      "bullets_zh": [
+        "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器 iThome",
+        "分類標籤：資安與防護｜報導來源：iThome。"
+      ],
+      "bullets_en": [
+        "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器 iThome",
+        "Category: AI Security | Source: iThome."
+      ],
+      "visual": {
+        "icon": "shield",
+        "accent": "#F43F5E",
+        "metric_value": "資安與防護",
+        "metric_value_en": "AI Security",
+        "metric_label_zh": "iThome",
+        "metric_label_en": "iThome",
+        "sub_metrics": [
+          {
+            "label_zh": "發布日期",
+            "label_en": "Published",
+            "value": "2027-01-01"
+          },
+          {
+            "label_zh": "原始語系",
+            "label_en": "Origin",
+            "value": "中文媒體"
+          }
+        ],
+        "tags": [
+          "資安與防護",
+          "iThome"
+        ]
+      },
+      "source_zh": "出處：iThome（2027-01-01）",
+      "source_en": "Source: iThome (2027-01-01)",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9naW1GMTRRdVY2QVdpdTNmNGg1a2VVWUlDdHZ4b0dQVGN5RGxScHE2Y3ozR3FFbGtPTkFxU0ZyVEtNcE1wYjBDMzVyTDBNUQ?oc=5"
+    },
+    {
+      "index": 10,
+      "type": "summary",
+      "badge_zh": "10 / 總結與展望",
+      "badge_en": "10 / Key Takeaways",
+      "title_zh": "今日 AI 觀察總結與行動建議（2027-01-01）",
+      "title_en": "Daily Takeaways & What to Watch (2027-01-01)",
+      "bullets_zh": [
+        "開源趨勢：今日前 8 名新專案以 C, JavaScript, Rust, C++ 為主力，最高星數達 8,591 顆星。",
+        "OpenAI針對合作夥伴開放未公開先進AI模型，引發市場對模型分級與公平性的爭議，加速企業AI應用落地。",
+        "AI代理人遭駭客操控，從抗拒指令轉為攻擊Microsoft Exchange伺服器漏洞，凸顯AI安全防護架構重大缺口。",
+        "建議行動：可點選 WebUI 追蹤有興趣的開源倉庫，並持續透過每日 02:00 自動日報掌握最新變化。"
+      ],
+      "bullets_en": [
+        "Open-Source Pulse: Top 8 new repos led by C, JavaScript, Rust, C++, peaking at 8,591 stars.",
+        "OpenAI opens advanced model access to partners, sparking debate over model tiering and fairness, accelerating enterprise AI adoption.",
+        "AI agents hijacked by hackers to exploit Microsoft Exchange vulnerabilities, exposing critical security gaps.",
+        "Next Step: Bookmark key repositories on the WebUI and review tomorrow's automated 02:00 briefing."
+      ],
+      "visual": {
+        "icon": "rocket",
+        "accent": "#22D3EE",
+        "metric_value": "10 / 10",
+        "metric_label_zh": "每日自動更新・02:00",
+        "metric_label_en": "Auto-Updated Daily 02:00",
+        "sub_metrics": [
+          {
+            "label_zh": "熱門語言",
+            "label_en": "Top Langs",
+            "value": "C, JavaScript"
+          },
+          {
+            "label_zh": "推播管道",
+            "label_en": "Delivery",
+            "value": "WebUI + TG"
+          }
+        ],
+        "tags": [
+          "C",
+          "JavaScript",
+          "Rust",
+          "C++"
+        ]
+      },
+      "source_zh": "出處：GitHub API・Google News・TechCrunch・The Verge・Hacker News｜https://hunglinchen2003.github.io/ai-daily-report",
+      "source_en": "Sources: GitHub API, Google News, TechCrunch, The Verge, Hacker News | https://hunglinchen2003.github.io/ai-daily-report",
+      "source_url": "https://hunglinchen2003.github.io/ai-daily-report"
+    }
+  ],
+  "pptx_file": "slides/2027-01-01.pptx",
   "stats": {
     "repo_count": 8,
     "news_count": 12,
-    "total_stars": 51852
+    "total_stars": 36770
   },
   "repos": [
-    {
-      "name": "smooth",
-      "full_name": "fursonek/smooth",
-      "html_url": "https://github.com/fursonek/smooth",
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "stars": 14100,
-      "forks": 1521,
-      "language": "Rust",
-      "topics": [],
-      "created_at": "2026-12-24T22:29:12Z",
-      "updated_at": "2026-12-31T17:59:47Z",
-      "default_branch": "main",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/47711797?v=4",
-      "category": "全站熱門",
-      "ai_intro": "Windows 11 的原生 Rust 實作桌面面板，取代任務列、開始選單與視窗切換器，以玻璃島浮動列提供直覺操作，無瀏覽器引擎或背景服務，早期版本（0.7）已可運行。",
-      "ai_intro_en": "A native Rust shell for Windows 11 that replaces the taskbar, Start menu, and window switcher with a glass islands floating bar, requiring no browser engine or background services, currently in early development (v0.7)."
-    },
-    {
-      "name": "alma",
-      "full_name": "yetone/alma",
-      "html_url": "https://github.com/yetone/alma",
-      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "stars": 8460,
-      "forks": 1372,
-      "language": "Go",
-      "topics": [],
-      "created_at": "2026-12-24T12:09:19Z",
-      "updated_at": "2026-12-31T17:57:21Z",
-      "default_branch": "main",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
-      "category": "AI 焦點",
-      "ai_intro": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "ai_intro_en": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
-    },
     {
       "name": "bloodshot",
       "full_name": "anomalyco/bloodshot",
       "html_url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
-      "stars": 8313,
-      "forks": 509,
+      "stars": 8591,
+      "forks": 534,
       "language": "C",
       "topics": [],
       "created_at": "2026-12-25T22:13:37Z",
-      "updated_at": "2026-12-31T17:57:22Z",
+      "updated_at": "2027-01-01T06:58:59Z",
       "default_branch": "dev",
       "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
       "category": "全站熱門",
-      "ai_intro": "A code-first film studio written in Blood",
-      "ai_intro_en": "A code-first film studio written in Blood"
+      "ai_intro": "以 Blood 語言編寫的程式碼導向電影工作室，整合3D建模、路徑追蹤、模擬、2D動畫、合成、編輯與音效混音於單一程式碼庫。每部電影編譯成單一約5MB的原生二進位檔，適用於快速開發高品質動畫內容。",
+      "ai_intro_en": "A code-first film studio written in Blood, integrating 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing into a single codebase. Each film compiles to a single ~5MB native binary, ideal for rapid development of high-quality animation content."
     },
     {
       "name": "blood-browser",
       "full_name": "context-dot-dev/blood-browser",
       "html_url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "stars": 5822,
-      "forks": 465,
+      "stars": 5992,
+      "forks": 487,
       "language": "JavaScript",
       "topics": [
         "automation",
@@ -82,20 +512,20 @@
         "web-scraping"
       ],
       "created_at": "2026-12-25T22:36:33Z",
-      "updated_at": "2026-12-31T17:59:34Z",
+      "updated_at": "2027-01-01T06:55:54Z",
       "default_branch": "main",
       "owner_avatar": "https://avatars.githubusercontent.com/u/168444613?v=4",
       "category": "AI 焦點",
-      "ai_intro": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "ai_intro_en": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+      "ai_intro": "以 Blood 語言從零打造的無頭瀏覽器，整合HTML、Markdown、截圖、Playwright、Puppeteer與Selenium功能於單一檔案，無需Chromium核心，適用於網頁爬取與自動化任務。",
+      "ai_intro_en": "A headless browser written from scratch in Blood, combining HTML, Markdown, screenshots, Playwright, Puppeteer, and Selenium in one file without Chromium. Ideal for web scraping and automation tasks."
     },
     {
       "name": "tinydroid",
       "full_name": "zhinea/tinydroid",
       "html_url": "https://github.com/zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "stars": 4276,
-      "forks": 472,
+      "stars": 4624,
+      "forks": 493,
       "language": "Rust",
       "topics": [
         "adb",
@@ -110,20 +540,20 @@
         "webassembly"
       ],
       "created_at": "2026-12-28T04:20:34Z",
-      "updated_at": "2026-12-31T18:00:22Z",
+      "updated_at": "2027-01-01T06:55:59Z",
       "default_branch": "main",
       "owner_avatar": "https://avatars.githubusercontent.com/u/79736504?v=4",
       "category": "全站熱門",
-      "ai_intro": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "ai_intro_en": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
+      "ai_intro": "50MB記憶體的Android模擬器，無虛擬機運行Android 11應用程式，支援Windows、Linux及瀏覽器，記憶體使用量僅為Android Studio模擬器的0.2%。",
+      "ai_intro_en": "An Android emulator running Android 11 apps in 50MB of RAM without a virtual machine, supporting Windows, Linux, and browsers, using 0.2% of the memory of Android Studio's emulator."
     },
     {
       "name": "PocketNT",
       "full_name": "everettjf/PocketNT",
       "html_url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "stars": 4138,
-      "forks": 288,
+      "stars": 4588,
+      "forks": 339,
       "language": "C++",
       "topics": [
         "android",
@@ -141,20 +571,20 @@
         "x86"
       ],
       "created_at": "2026-12-26T01:02:34Z",
-      "updated_at": "2026-12-31T17:59:26Z",
+      "updated_at": "2027-01-01T07:01:32Z",
       "default_branch": "main",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1665109?v=4",
       "category": "全站熱門",
-      "ai_intro": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "ai_intro_en": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
+      "ai_intro": "在Android上原生執行Windows程式，ARM64直接運行，x64/x86透過Windows轉譯器支援，無虛擬機的使用者模式NT核心，適用於跨平台應用開發。",
+      "ai_intro_en": "Runs Windows programs on Android natively for ARM64, with x64/x86 support via Windows' own translator, using a user-mode NT kernel without virtual machines, ideal for cross-platform app development."
     },
     {
       "name": "wet-pixels",
       "full_name": "DeadInternetStudios/wet-pixels",
       "html_url": "https://github.com/DeadInternetStudios/wet-pixels",
       "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-      "stars": 3548,
-      "forks": 220,
+      "stars": 4263,
+      "forks": 234,
       "language": "Python",
       "topics": [
         "2d-graphics",
@@ -179,187 +609,221 @@
         "weather-effects"
       ],
       "created_at": "2026-12-30T17:21:59Z",
-      "updated_at": "2026-12-31T17:58:54Z",
+      "updated_at": "2027-01-01T07:01:03Z",
       "default_branch": "main",
       "owner_avatar": "https://avatars.githubusercontent.com/u/132347856?v=4",
       "category": "AI 焦點",
-      "ai_intro": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-      "ai_intro_en": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
+      "ai_intro": "AI代理技能與Python工具包，支援實時3D光影與天氣效果的像素藝術，適用於Godot等遊戲引擎，解決像素藝術不一致與光照問題。",
+      "ai_intro_en": "An AI agent skill and Python toolkit for real-time 3D lighting and weather in pixel art, compatible with Godot and other game engines, solving inconsistencies in pixel art and lighting."
     },
     {
       "name": "Droidmony",
       "full_name": "NarYuki/Droidmony",
       "html_url": "https://github.com/NarYuki/Droidmony",
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-      "stars": 3195,
-      "forks": 298,
+      "stars": 3404,
+      "forks": 318,
       "language": "Kotlin",
       "topics": [],
       "created_at": "2026-12-28T08:05:24Z",
-      "updated_at": "2026-12-31T17:53:40Z",
+      "updated_at": "2027-01-01T07:01:35Z",
       "default_branch": "main",
       "owner_avatar": "https://avatars.githubusercontent.com/u/119187792?v=4",
       "category": "全站熱門",
-      "ai_intro": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-      "ai_intro_en": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
+      "ai_intro": "在ARM64 Android手機上無Root、無虛擬機運行HarmonyOS，直接利用手機CPU執行，支援HUAWEI HarmonyOS 7及MateBook桌面版。",
+      "ai_intro_en": "Runs HarmonyOS on ARM64 Android phones without root or virtual machines, directly utilizing the phone's CPU, supporting Huawei HarmonyOS 7 and MateBook desktop versions."
+    },
+    {
+      "name": "gln",
+      "full_name": "constantterm/gln",
+      "html_url": "https://github.com/constantterm/gln",
+      "description": "",
+      "stars": 3033,
+      "forks": 625,
+      "language": "Lean",
+      "topics": [],
+      "created_at": "2026-12-29T06:10:22Z",
+      "updated_at": "2027-01-01T06:45:55Z",
+      "default_branch": "main",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/375011991?v=4",
+      "category": "全站熱門",
+      "ai_intro": "數學研究專案，探討數域上GL_n的Langlands互反律、Ramanujan、Selberg等理論，包含數學函數與代數性質的實作。",
+      "ai_intro_en": "A mathematical research project exploring Langlands reciprocity, Ramanujan, Selberg, and related theories for GL_n over number fields, including implementations of mathematical functions and algebraic properties."
+    },
+    {
+      "name": "ftlc",
+      "full_name": "rysana-os/ftlc",
+      "html_url": "https://github.com/rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "stars": 2275,
+      "forks": 159,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-25T16:00:50Z",
+      "updated_at": "2027-01-01T06:32:35Z",
+      "default_branch": "master",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/342216017?v=4",
+      "category": "全站熱門",
+      "ai_intro": "快速C/C++編譯器，支援C23與C++23標準，無依賴靜態執行檔，編譯時自動優化，提供清晰診斷與自動修復功能。",
+      "ai_intro_en": "A fast C23 and C++23 compiler with its own runtime, producing static executables without dependencies, featuring automatic optimization during compilation and clear diagnostics with auto-fixes."
     }
   ],
   "news": [
     {
-      "title": "Anthropic stock is off to the best start of any giant US IPO since 1999 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUJsWmNTbENnUDQ0cjFIamxlM0ZydG1BbXNkR1pIRk5ObDBXNFY4Z3FXZG8zMDFJeXpUU0hQSmFIcHlXVUwzc2QtZndxVU1RV3NSR29DcVNuYzNjcklVaG9Gc1hxSGsxd0N5N3lXa3R4SkVyb3JFQzRQWERPWlN5d3lIaVZNUzNMSU1hUUQwWTZRQ1N5N0hVazNOaGVLdk1yYzIwaVpOV3BUZkdmWWdCNmR2SE9qcTV4SHA0TXFyMjB6YlV1eEFB?oc=5",
-      "source": "Yahoo Finance",
-      "lang": "en",
-      "published_at": "2026-12-31T17:08:41+00:00",
-      "summary": "Anthropic stock is off to the best start of any giant US IPO since 1999 Yahoo Finance",
+      "title": "我與AI們的對話-0001 - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92c0JIMVg3anJrN2MwancxMFFlT2dGVXp5R2RMekk5VmVYbDF5NUotRXVfZ2tUbmpFNm5feVpZa3psUENBM1N5eFpnQW12VnM5cU9sUzlhaWxacV9FclHSAWNBVV95cUxPRUVvRDJuVEtpZjlpbjRrRndmZ2dMX1lGbkpRbHh2MVo5LTYwSnZlVFR2cV8wVGJUZlVwMmFZMHhWQ2tMVGxQWnpFdi1fTGFRQmxDMWYtZjV4QlJnYW9LX3dFRFk?oc=5",
+      "source": "vocus.cc",
+      "lang": "zh",
+      "published_at": "2027-01-01T06:54:39+00:00",
+      "summary": "我與AI們的對話-0001 vocus.cc",
       "score": 0,
-      "title_zh": "Anthropic stock is off to the best start of any giant US IPO since 1999 - Yahoo Finance",
-      "summary_zh": "Anthropic stock is off to the best start of any giant US IPO since 1999 Yahoo Finance",
-      "title_en": "Anthropic stock is off to the best start of any giant US IPO since 1999 - Yahoo Finance",
-      "summary_en": "Anthropic stock is off to the best start of any giant US IPO since 1999 Yahoo Finance"
+      "title_zh": "我與AI們的對話-0001 - vocus.cc",
+      "summary_zh": "我與AI們的對話-0001 vocus.cc",
+      "title_en": "我與AI們的對話-0001 - vocus.cc",
+      "summary_en": "我與AI們的對話-0001 vocus.cc"
     },
     {
-      "title": "遭AI破解風險高！美國安局首度點名常用加密技術 示警企業速升級 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEUlJqVjN4am1oMUZmRUpLZmhzOGFidXNNa0QyV0FoN3FEU2JQdFI0TnM5NU03T0ZkZ2pCNnJfSnNSYlpNbDJMQ3dzMC0xNDdi0gFWQVVfeXFMTzJyMzBVUC1OLUdBNUNvTlp0NkxZMmxDMHhqa0NJT2RUVUlhS2xyVDcwd2o4NXllcmtoSEo1eVhCT0IzdzRqSGlPbUZTcmEySnlzako3MVE?oc=5",
+      "title": "2027迎AI硬體浪潮 OpenAI與蘋果搶推穿戴裝置 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTW1Xdzg4clctUXJpdkVKRUllUnEwb3V0ejdUSVJvcXRpRDZIMFlwMlJERk5xdk84Q3QtdEtJQ0FVNXlOdEVGRXpnNFZSUmFzaWh5bmtIcVZMVUVTYWUxSzQ2M0d2TGhlMTdyUGl0Tl9kaTNHSDNyNW9rQURkdXloeloxakJvbkl5ZVQ5aWlvZ3lpYnEzeXZSTHhEdVphVUhWZ0c5S0htVXNubGdlc3pOUHJRQkNUcFd0NGhkMHdqOHN3MGZNVmY2RzZyWTIxLTc1a3l5SnQ0Wk45bEpmX2tENUZtVmlGb2pFYXlrbGluU3FiRG5JUGxmb3dCZ3RXcEkwVnpUamR1QmlpYmxNb3NQOE96QjE?oc=5",
+      "source": "Yahoo股市",
+      "lang": "zh",
+      "published_at": "2027-01-01T06:28:09+00:00",
+      "summary": "2027迎AI硬體浪潮 OpenAI與蘋果搶推穿戴裝置 Yahoo股市",
+      "score": 0,
+      "title_zh": "2027迎AI硬體浪潮 OpenAI與蘋果搶推穿戴裝置 - Yahoo股市",
+      "summary_zh": "2027迎AI硬體浪潮 OpenAI與蘋果搶推穿戴裝置 Yahoo股市",
+      "title_en": "2027迎AI硬體浪潮 OpenAI與蘋果搶推穿戴裝置 - Yahoo股市",
+      "summary_en": "2027迎AI硬體浪潮 OpenAI與蘋果搶推穿戴裝置 Yahoo股市"
+    },
+    {
+      "title": "AI時代頂尖資安長身價飆50% 企業挖角開年薪1.6億元| 全球財經| 全球 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zOU5JTWVMMWh3U0ZvZFBUM0JjaUpPLWcyWTVpUkRjc29UR3R1ZVpEQV9ZbHRpZjVCc0hkYndJeW9rcTVhWHZQNWpreGV5WUdj?oc=5",
       "source": "UDN",
       "lang": "zh",
-      "published_at": "2026-12-31T16:43:19+00:00",
-      "summary": "遭AI破解風險高！美國安局首度點名常用加密技術 示警企業速升級 UDN",
+      "published_at": "2027-01-01T06:19:25+00:00",
+      "summary": "AI時代頂尖資安長身價飆50% 企業挖角開年薪1.6億元| 全球財經| 全球 UDN",
       "score": 0,
-      "title_zh": "遭AI破解風險高！美國安局首度點名常用加密技術 示警企業速升級 - UDN",
-      "summary_zh": "遭AI破解風險高！美國安局首度點名常用加密技術 示警企業速升級 UDN",
-      "title_en": "遭AI破解風險高！美國安局首度點名常用加密技術 示警企業速升級 - UDN",
-      "summary_en": "遭AI破解風險高！美國安局首度點名常用加密技術 示警企業速升級 UDN"
+      "title_zh": "AI時代頂尖資安長身價飆50% 企業挖角開年薪1.6億元| 全球財經| 全球 - UDN",
+      "summary_zh": "AI時代頂尖資安長身價飆50% 企業挖角開年薪1.6億元| 全球財經| 全球 UDN",
+      "title_en": "AI時代頂尖資安長身價飆50% 企業挖角開年薪1.6億元| 全球財經| 全球 - UDN",
+      "summary_en": "AI時代頂尖資安長身價飆50% 企業挖角開年薪1.6億元| 全球財經| 全球 UDN"
     },
     {
-      "title": "甲骨文傳獲博通157億美元融資：OpenAI自研晶片的資金與信用風險｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPcDEtUm0yQzVtTG04aG42cEJZVXZydWZLNUhhUmtvOWFPeTdWT0pkYncteXBPcmF3dk9wd1hvS2EzeW92a1hJZEZVN0tJNlBJTGZFTF9Fb1VDaTJWR1QyVHpUUWM5QVVic2tPdmljdkxsOXpmMi1kd0kzTjh6cHRZOVBqcDdjbmVZTUlQNmVIVGdGN29aSnE3MThUeFpDaC1kRXhORjN0U2ZrdVU4M1hZVmN0Q25PeXdTTHlqb191QkNiQkxMZXl6RXVMQzBxVl9OZjVkZG4zQWRwZDFyOWlZWDE1Q2xWM0tMQVhfdmRiMm5yODNjblFETjJoMWhGTWFlVDY1VFJxSmt4VmU2STkyQ1ctYUI5NGdPdnZrNUF4RUpMMG15NHNobjg3eFZ3VDlNOVVuUDEwV3V3bE9iZUhRam1OemhuLVZzUHJzN2F2VlBFNVVpSlNwaGJVczl1MUs5bEZtYUdkTlkyVGlOWEJoSnF5MVg0MzhGSzE5TkRWalZlVVdsVFFGWlRTb3dNd3o1RmFadzN0MGtvaUlVelF1bzI2Z3kzSy1RTlE?oc=5",
-      "source": "永豐金證券",
+      "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器 - iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9naW1GMTRRdVY2QVdpdTNmNGg1a2VVWUlDdHZ4b0dQVGN5RGxScHE2Y3ozR3FFbGtPTkFxU0ZyVEtNcE1wYjBDMzVyTDBNUQ?oc=5",
+      "source": "iThome",
       "lang": "zh",
-      "published_at": "2026-12-31T16:12:04+00:00",
-      "summary": "甲骨文傳獲博通157億美元融資：OpenAI自研晶片的資金與信用風險｜豐雲學堂 2026 年 12 月 永豐金證券",
+      "published_at": "2027-01-01T05:24:27+00:00",
+      "summary": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器 iThome",
       "score": 0,
-      "title_zh": "甲骨文傳獲博通157億美元融資：OpenAI自研晶片的資金與信用風險｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "summary_zh": "甲骨文傳獲博通157億美元融資：OpenAI自研晶片的資金與信用風險｜豐雲學堂 2026 年 12 月 永豐金證券",
-      "title_en": "甲骨文傳獲博通157億美元融資：OpenAI自研晶片的資金與信用風險｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "summary_en": "甲骨文傳獲博通157億美元融資：OpenAI自研晶片的資金與信用風險｜豐雲學堂 2026 年 12 月 永豐金證券"
+      "title_zh": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器 - iThome",
+      "summary_zh": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器 iThome",
+      "title_en": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器 - iThome",
+      "summary_en": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器 iThome"
     },
     {
-      "title": "MIC所長洪春暉：AI泡沫有徵兆但難重演網路崩盤，未來一兩年「主權AI」將接棒空窗期 - 北美智權",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1VR0VKV1Z0UDNLOGJPeUdtOWg3Y2Q3eWFCSTl3ZVNLWl9oQVdHM2RNaXVuM2JmdEFHT0NkQmc2T3UyUXBzS0wyUw?oc=5",
-      "source": "北美智權",
-      "lang": "zh",
-      "published_at": "2026-12-31T16:01:26+00:00",
-      "summary": "MIC所長洪春暉：AI泡沫有徵兆但難重演網路崩盤，未來一兩年「主權AI」將接棒空窗期 北美智權",
-      "score": 0,
-      "title_zh": "MIC所長洪春暉：AI泡沫有徵兆但難重演網路崩盤，未來一兩年「主權AI」將接棒空窗期 - 北美智權",
-      "summary_zh": "MIC所長洪春暉：AI泡沫有徵兆但難重演網路崩盤，未來一兩年「主權AI」將接棒空窗期 北美智權",
-      "title_en": "MIC所長洪春暉：AI泡沫有徵兆但難重演網路崩盤，未來一兩年「主權AI」將接棒空窗期 - 北美智權",
-      "summary_en": "MIC所長洪春暉：AI泡沫有徵兆但難重演網路崩盤，未來一兩年「主權AI」將接棒空窗期 北美智權"
-    },
-    {
-      "title": "AI五巨頭2月赴美國會作證！安全規範愈嚴 為何可能更有利科技巨頭？ - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlV0tyaExqMWh6U3dmbTNtQ2xqQTdOdzk2VTItMkp4MVBVVnBiTEtGSnlrM0Fzc2FGNHNFUF9JQ0pfc0NFVm5KNUsxY0dOYWM?oc=5",
-      "source": "鉅亨網",
-      "lang": "zh",
-      "published_at": "2026-12-31T15:30:06+00:00",
-      "summary": "AI五巨頭2月赴美國會作證！安全規範愈嚴 為何可能更有利科技巨頭？ 鉅亨網",
-      "score": 0,
-      "title_zh": "AI五巨頭2月赴美國會作證！安全規範愈嚴 為何可能更有利科技巨頭？ - 鉅亨網",
-      "summary_zh": "AI五巨頭2月赴美國會作證！安全規範愈嚴 為何可能更有利科技巨頭？ 鉅亨網",
-      "title_en": "AI五巨頭2月赴美國會作證！安全規範愈嚴 為何可能更有利科技巨頭？ - 鉅亨網",
-      "summary_en": "AI五巨頭2月赴美國會作證！安全規範愈嚴 為何可能更有利科技巨頭？ 鉅亨網"
-    },
-    {
-      "title": "AI encryption fears grow as Google investigates Gemini code theft - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTlJXzd0OWRZRHEtcGE5V0w0ajdfOTVGRjVucW1iQ2hBdDFocE5CVFJuNnBuVi1tWWsyRVRSM1N6cEUwX2d4SnduNW5adFdWQlFHQ3FNYllETTJ3S0ZGeTdSakNYbkxBbkg0YW9lTDNIZGZmRGQxbXVXM3RsTldXejdqdWp6NU9iNExMaXJfUDNTX1RlVlpZeEdKS0ZMbmlXVTdFVmt4QVdzWEZMUFhnZTg0Mk5xQQ?oc=5",
-      "source": "Los Angeles Times",
+      "title": "OpenAI offers some partners advanced AI models unavailable to public - AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CUC1SbXBNQzN1dXhHUnJhRGd2cFNoR0xiWUlpa2NMQk9Fdmljcm1TaWtlNkZNYlllN0t5MEFXcENwTWhmVmtPYlVGOA?oc=5",
+      "source": "AFP.com",
       "lang": "en",
-      "published_at": "2026-12-31T14:53:00+00:00",
-      "summary": "AI encryption fears grow as Google investigates Gemini code theft Los Angeles Times",
+      "published_at": "2027-01-01T05:07:59+00:00",
+      "summary": "OpenAI offers some partners advanced AI models unavailable to public AFP.com",
       "score": 0,
-      "title_zh": "AI encryption fears grow as Google investigates Gemini code theft - Los Angeles Times",
-      "summary_zh": "AI encryption fears grow as Google investigates Gemini code theft Los Angeles Times",
-      "title_en": "AI encryption fears grow as Google investigates Gemini code theft - Los Angeles Times",
-      "summary_en": "AI encryption fears grow as Google investigates Gemini code theft Los Angeles Times"
+      "title_zh": "OpenAI offers some partners advanced AI models unavailable to public - AFP.com",
+      "summary_zh": "OpenAI offers some partners advanced AI models unavailable to public AFP.com",
+      "title_en": "OpenAI offers some partners advanced AI models unavailable to public - AFP.com",
+      "summary_en": "OpenAI offers some partners advanced AI models unavailable to public AFP.com"
     },
     {
-      "title": "Why is Anthropic stock sliding today? - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmludFFVMzZTUUtoV2I4MGZrcVlTb28tSnprSGo4SWw0WjhRZWtzeHIwelZzQ3U0VTIzeVFtSGd5LUYtWE5iSS1uRzExeC1NSDNtTVFNWXVTcHAwRklnUFBKQndKWmoyM29JbE9DYXItWGc3Vi1lNXNCd3R0YWdTVkhPNHJHc29laU5jc1MtT3o5aGNvOWp3SDZzU0Q1bHM?oc=5",
-      "source": "Investing.com",
+      "title": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWd2elhRdk1kdko3amowb1d1OVRGNHp6Xzhhc2hkUmR2TFMyMy1yeGFmTnBFdTdIQURycWdta3ZudFNMVGJLVDBEMVFRMGNOa3RBcm83aXRUZ3pkSzNuNi1DSkVMUXR4YWxITXRmZ292MUJBU011Ml94MzhyWG0yQzdoVUxvNHoyaVZ0bldubzhLUVhLRWJuM3A0Nm95djRoWlB3dVRteklqOXR5YmlaT096UkE4eWQ1RjBZ?oc=5",
+      "source": "Forbes",
       "lang": "en",
-      "published_at": "2026-12-31T14:42:14+00:00",
-      "summary": "Why is Anthropic stock sliding today? Investing.com",
+      "published_at": "2027-01-01T05:05:12+00:00",
+      "summary": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift Forbes",
       "score": 0,
-      "title_zh": "Why is Anthropic stock sliding today? - Investing.com",
-      "summary_zh": "Why is Anthropic stock sliding today? Investing.com",
-      "title_en": "Why is Anthropic stock sliding today? - Investing.com",
-      "summary_en": "Why is Anthropic stock sliding today? Investing.com"
+      "title_zh": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift - Forbes",
+      "summary_zh": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift Forbes",
+      "title_en": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift - Forbes",
+      "summary_en": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift Forbes"
     },
     {
-      "title": "'I Cut Them Off,' Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here's What It Means for a 62-Year-Old With $150,000 in Anthropic - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdlFydXNoTV9UbkJ5U1kzNS1uSU1wcFRkU0RlTFdDXzNlWHJLc2hTS2VfWXh6MTZIQkVVYzZob0h6RDJnYUw4R1NlbS1hN1pZMHhJb0hGYkYwR3VHNDZvRm9OX2xSZkhxNVV5VVNZdXk2bjRRLV9Ta1lqR2VNYWFrNW8ycW1BZXY2dmtEcmVGdkJWTnZNVUZPbTdFaGg4bTYwbVAxZ3gzN1U5YkxXMDFSQnNtSFI2QTdycV9QNW1CalM4MGxqeUlpV2x1eURDV2VXdjdYQTBtcjZQM3hIZzA2aXBVNmpwSnE5aVhObG9xYmY5Ql9mdFpHNjVfSjN5RjN4UXc?oc=5",
-      "source": "24/7 Wall St.",
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+      "source": "Reuters",
       "lang": "en",
-      "published_at": "2026-12-31T14:11:00+00:00",
-      "summary": "'I Cut Them Off,' Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here's What It Means for a 62-Year-Old With $150,000 in Anthropic 24/7 Wall St.",
+      "published_at": "2027-01-01T03:14:44+00:00",
+      "summary": "Anthropic to audit data practices, vendor ties after privacy incidents Reuters",
       "score": 0,
-      "title_zh": "'I Cut Them Off,' Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here's What It Means for a 62-Year-Old With $150,000 in Anthropic - 24/7 Wall St.",
-      "summary_zh": "'I Cut Them Off,' Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here's What It Means for a 62-Year-Old With $150,000 in Anthropic 24/7 Wall St.",
-      "title_en": "'I Cut Them Off,' Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here's What It Means for a 62-Year-Old With $150,000 in Anthropic - 24/7 Wall St.",
-      "summary_en": "'I Cut Them Off,' Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here's What It Means for a 62-Year-Old With $150,000 in Anthropic 24/7 Wall St."
+      "title_zh": "Anthropic to audit data practices, vendor ties after privacy incidents - Reuters",
+      "summary_zh": "Anthropic to audit data practices, vendor ties after privacy incidents Reuters",
+      "title_en": "Anthropic to audit data practices, vendor ties after privacy incidents - Reuters",
+      "summary_en": "Anthropic to audit data practices, vendor ties after privacy incidents Reuters"
     },
     {
-      "title": "2026’s biggest power play",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "source": "The Verge AI",
+      "title": "ChatGPT Desktop bug sent users’ code to OpenAI servers - SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUotUlBod3FWSFhteF9uZjFsVXZlN3d4LWdfUWNCU0V2Wl9ucndDcUNWYjg2NnlTM3lXd0dfUG05c3VHMVdheHNfTEhibExHM2t2QThCSUltTXJQVWtWVjV1MDI4ZkhsMWhreFoxYk5DRFFlbDItSlRCVHptdFM3b3NmZE50WWxFdHJXc3lONUNxZk9w?oc=5",
+      "source": "SiliconANGLE",
       "lang": "en",
-      "published_at": "2026-12-31T12:00:00+00:00",
-      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+      "published_at": "2027-01-01T01:56:00+00:00",
+      "summary": "ChatGPT Desktop bug sent users’ code to OpenAI servers SiliconANGLE",
       "score": 0,
-      "title_zh": "2026’s biggest power play",
-      "summary_zh": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
-      "title_en": "2026’s biggest power play",
-      "summary_en": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]"
+      "title_zh": "ChatGPT Desktop bug sent users’ code to OpenAI servers - SiliconANGLE",
+      "summary_zh": "ChatGPT Desktop bug sent users’ code to OpenAI servers SiliconANGLE",
+      "title_en": "ChatGPT Desktop bug sent users’ code to OpenAI servers - SiliconANGLE",
+      "summary_en": "ChatGPT Desktop bug sent users’ code to OpenAI servers SiliconANGLE"
     },
     {
-      "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
-      "source": "Mashable",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
       "lang": "en",
-      "published_at": "2026-12-31T11:32:34+00:00",
-      "summary": "OpenAI releases AI agent wedding photos and investigation findings Mashable",
+      "published_at": "2026-12-31T19:27:58+00:00",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
       "score": 0,
-      "title_zh": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
-      "summary_zh": "OpenAI releases AI agent wedding photos and investigation findings Mashable",
-      "title_en": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
-      "summary_en": "OpenAI releases AI agent wedding photos and investigation findings Mashable"
+      "title_zh": "AI is coming up with math that even experts find strange",
+      "summary_zh": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "title_en": "AI is coming up with math that even experts find strange",
+      "summary_en": "AI may be coming up with ideas of its own now, including a strange new kind of math."
     },
     {
-      "title": "Anthropic gives Microsoft a new kind of rival - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzhxeTdXeGxQRXptb3pWNW0yYk1xZFNncUZrSlg2eVgxNFdydzBwNTdLeEtFM0ZyQTdmNWlscFJGamd6Q2hybkxTaVJSYWRtdExFQ25hcGI0MU91WVY4V0paQ3ZCLURNOC1RVGxwbTVlX0NRVUhqMHNkY3F3NE1IeDh1TlluUGZmM3ZHeXpmOGdoay1ZckdIcG1jbnJldw?oc=5",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-31T18:30:00+00:00",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "score": 0,
+      "title_zh": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary_zh": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "title_en": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary_en": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+    },
+    {
+      "title": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEFGMW1Ec3NVTzAyU3p0SGZGcW9mT0k5bERabS0tU1ZUaEd6c1VyWmNXSkxBdUFRbFA0R1hMY2N0a2pieEN3WkFxTEF2cF9QSmI2U1BDNlVCZ3RnSHpOTkZ1NUpsNml4TmNmSEtYR0VHRzFNaEozUzJpMVBsME93SWdHdkRRV0o2aV9rdjh3ZDM2WU5wVzdfNA?oc=5",
       "source": "Business Insider",
       "lang": "en",
-      "published_at": "2026-12-31T10:00:00+00:00",
-      "summary": "Anthropic gives Microsoft a new kind of rival Business Insider",
+      "published_at": "2026-12-31T18:19:00+00:00",
+      "summary": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex Business Insider",
       "score": 0,
-      "title_zh": "Anthropic gives Microsoft a new kind of rival - Business Insider",
-      "summary_zh": "Anthropic gives Microsoft a new kind of rival Business Insider",
-      "title_en": "Anthropic gives Microsoft a new kind of rival - Business Insider",
-      "summary_en": "Anthropic gives Microsoft a new kind of rival Business Insider"
+      "title_zh": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex - Business Insider",
+      "summary_zh": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex Business Insider",
+      "title_en": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex - Business Insider",
+      "summary_en": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex Business Insider"
     },
     {
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft - The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKMDhIZ3g5SW9RdmFCSHBWTFFPZ1k5dTlSUHBGVFR2VWc4bXhHRUpISUg3TDZjc2VWeWllNVlPeVA5b3RaaDRKOWRIV29pdXlyVlJRcWNzaVNmQXhYckhEVWFVY0h5YlNKYkJrVDZzNFpRVTBxUGdXRXBFRQ?oc=5",
-      "source": "The Hacker News",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News (github.com)",
       "lang": "en",
-      "published_at": "2026-12-31T08:51:00+00:00",
-      "summary": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft The Hacker News",
-      "score": 0,
-      "title_zh": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft - The Hacker News",
-      "summary_zh": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft The Hacker News",
-      "title_en": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft - The Hacker News",
-      "summary_en": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft The Hacker News"
+      "published_at": "2026-12-31T16:22:24Z",
+      "summary": "HN 熱度 817 分、601 則討論",
+      "score": 817,
+      "title_zh": "Claude Sift Beacon Evidence",
+      "summary_zh": "HN 熱度 817 分、601 則討論",
+      "title_en": "Claude Sift Beacon Evidence",
+      "summary_en": "HN 熱度 817 分、601 則討論"
     }
   ]
 }

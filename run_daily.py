@@ -7,7 +7,7 @@ import logging
 import sys
 from datetime import datetime, timedelta, timezone
 
-from src.config import DATA_DIR, LOGS_DIR, PROJECT_ROOT, get_settings
+from src.config import DATA_DIR, DOCS_DIR, LOGS_DIR, PROJECT_ROOT, get_settings
 from src.git_publisher import publish_to_github
 from src.github_fetcher import fetch_top_new_github_repos
 from src.news_fetcher import fetch_ai_news
@@ -17,6 +17,7 @@ from src.ollama_summarizer import (
     build_fallback_briefing_en,
 )
 from src.site_builder import build_daily_data
+from src.slides_builder import build_slides_data, render_pptx
 from src.telegram_sender import send_telegram_report
 
 TAIPEI_TZ = timezone(timedelta(hours=8))
@@ -103,7 +104,19 @@ def main() -> int:
         briefing, briefing_en = summarizer.generate_daily_briefing(report_date, repos, news)
         model_label = settings.ollama_model
 
-    # 4. 更新 GitHub Pages 靜態網站資料
+    # 4. 建置每日 10 頁投影片（JSON + PowerPoint .pptx）與更新靜態網站資料
+    slides = build_slides_data(
+        report_date=report_date,
+        repos=repos,
+        news=news,
+        briefing=briefing,
+        briefing_en=briefing_en,
+        ollama_model=model_label,
+        github_pages_url=settings.github_pages_url,
+    )
+    pptx_path = DOCS_DIR / "slides" / f"{report_date}.pptx"
+    render_pptx(slides, report_date, pptx_path)
+
     daily_json = build_daily_data(
         data_dir=DATA_DIR,
         report_date=report_date,
@@ -112,8 +125,10 @@ def main() -> int:
         briefing=briefing,
         briefing_en=briefing_en,
         ollama_model=model_label,
+        slides=slides,
+        pptx_rel_path=f"slides/{report_date}.pptx",
     )
-    logger.info("WebUI 資料已更新：%s", daily_json)
+    logger.info("WebUI 資料與 10 頁簡報已更新：%s / %s", daily_json, pptx_path)
 
     # 5. 推播至 GitHub
     if skip_push:

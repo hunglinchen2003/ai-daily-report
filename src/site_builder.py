@@ -21,6 +21,8 @@ def build_daily_data(
     briefing: str,
     ollama_model: str,
     briefing_en: str = "",
+    slides: list[dict[str, Any]] | None = None,
+    pptx_rel_path: str = "",
 ) -> Path:
     """將每日收集與摘要結果輸出為 JSON，並更新歷史索引 index.json。"""
     data_dir.mkdir(parents=True, exist_ok=True)
@@ -38,6 +40,8 @@ def build_daily_data(
         "model": ollama_model,
         "briefing": briefing,
         "briefing_en": briefing_en,
+        "slides": slides or [],
+        "pptx_file": pptx_rel_path,
         "stats": {
             "repo_count": len(cleaned_repos),
             "news_count": len(news),

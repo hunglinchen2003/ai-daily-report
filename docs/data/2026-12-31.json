@@ -349,5 +349,468 @@
       "title_en": "How to get the AI pop-ups in your Google Docs to go away",
       "summary_en": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
     }
-  ]
+  ],
+  "slides": [
+    {
+      "index": 1,
+      "type": "overview",
+      "badge_zh": "01 / 今日趨勢總覽",
+      "badge_en": "01 / Daily Overview",
+      "title_zh": "AI 新聞與 GitHub 每日快報｜2026-12-31",
+      "title_en": "AI News & GitHub Daily Briefing | 2026-12-31",
+      "bullets_zh": [
+        "今日 GitHub 高星專案凸顯 Rust 與 C 語言在效能優化上的突破，如 Windows 桌面替代方案與跨平台 AI 代理工具；企業 AI 投資效益受質疑，Anthropic 事件引發 SpaceX 股價波動，反映產業對 AI 商業化落地的嚴肅檢視，開發者正積極打造低資源消耗的高效能工具以提升用戶體驗"
+      ],
+      "bullets_en": [
+        "Rust and C language projects on GitHub highlight performance breakthroughs, including a Windows desktop alternative and cross-platform AI agents.",
+        "Enterprise AI ROI faces scrutiny as the Anthropic incident triggers SpaceX stock volatility, signaling industry-wide seriousness about AI commercialization.",
+        "Developers prioritize low-resource, high-efficiency tools to enhance user experience amid growing demand for optimized AI solutions."
+      ],
+      "visual": {
+        "icon": "radar",
+        "accent": "#6366F1",
+        "metric_value": "47,550",
+        "metric_label_zh": "本日收錄專案總星數",
+        "metric_label_en": "Total Repo Stars Today",
+        "sub_metrics": [
+          {
+            "label_zh": "GitHub 新星",
+            "label_en": "New Repos",
+            "value": "8"
+          },
+          {
+            "label_zh": "AI 焦點新聞",
+            "label_en": "AI News",
+            "value": "12"
+          },
+          {
+            "label_zh": "摘要模型",
+            "label_en": "Local LLM",
+            "value": "qwen3:30b"
+          }
+        ],
+        "tags": [
+          "GitHub Trending",
+          "AI News",
+          "Local Ollama"
+        ]
+      },
+      "source_zh": "出處：AI 新聞與 GitHub 每日快報系統（本機 Ollama qwen3:30b 自動彙整）",
+      "source_en": "Source: AI News & GitHub Daily Report (Summarized by local Ollama qwen3:30b)",
+      "source_url": "https://hunglinchen2003.github.io/ai-daily-report"
+    },
+    {
+      "index": 2,
+      "type": "repo",
+      "badge_zh": "02 / GitHub 新星 #1",
+      "badge_en": "02 / GitHub Star #1",
+      "title_zh": "fursonek/smooth（⭐ 13,157）",
+      "title_en": "fursonek/smooth (⭐ 13,157)",
+      "bullets_zh": [
+        "Windows 11 的原生 Rust 桌面替代方案，整合任務列、開始選單與視窗切換功能，以玻璃島浮動列提供直觀操作體驗，無需瀏覽器引擎或後台服務",
+        "主要開發語言為 Rust，目前累積 13,157 顆星與 1,433 次分支。"
+      ],
+      "bullets_en": [
+        "A native Rust desktop alternative for Windows 11, integrating taskbar, Start menu, and window switching with a glass island floating bar for intuitive interaction, requiring no browser engine or background services.",
+        "Built with Rust, reaching 13,157 stars and 1,433 forks."
+      ],
+      "visual": {
+        "icon": "repo",
+        "accent": "#F59E0B",
+        "metric_value": "⭐ 13,157",
+        "metric_label_zh": "全站熱門",
+        "metric_label_en": "Trending New Repo",
+        "sub_metrics": [
+          {
+            "label_zh": "程式語言",
+            "label_en": "Language",
+            "value": "Rust"
+          },
+          {
+            "label_zh": "Forks",
+            "label_en": "Forks",
+            "value": "1,433"
+          },
+          {
+            "label_zh": "建立日期",
+            "label_en": "Created",
+            "value": "2026-12-24"
+          }
+        ],
+        "tags": [
+          "Rust",
+          "全站熱門"
+        ]
+      },
+      "source_zh": "出處：GitHub 專案 fursonek/smooth｜https://github.com/fursonek/smooth",
+      "source_en": "Source: GitHub fursonek/smooth | https://github.com/fursonek/smooth",
+      "source_url": "https://github.com/fursonek/smooth"
+    },
+    {
+      "index": 3,
+      "type": "repo",
+      "badge_zh": "03 / GitHub 新星 #2",
+      "badge_en": "03 / GitHub Star #2",
+      "title_zh": "yetone/alma（⭐ 8,262）",
+      "title_en": "yetone/alma (⭐ 8,262)",
+      "bullets_zh": [
+        "跨平台 AI 代理管理工具，支援 macOS、Windows、Linux 及行動裝置，整合 Claude、Codex 等多模型代理，提供聊天界面與本地記憶功能，無需編譯即可安裝使用",
+        "主要開發語言為 Go，目前累積 8,262 顆星與 1,319 次分支。"
+      ],
+      "bullets_en": [
+        "A cross-platform AI agent harness supporting macOS, Windows, Linux, and mobile devices, integrating multiple models like Claude and Codex with a chat interface and local memory, ready to use without compilation.",
+        "Built with Go, reaching 8,262 stars and 1,319 forks."
+      ],
+      "visual": {
+        "icon": "repo",
+        "accent": "#06B6D4",
+        "metric_value": "⭐ 8,262",
+        "metric_label_zh": "AI 焦點",
+        "metric_label_en": "AI Spotlight",
+        "sub_metrics": [
+          {
+            "label_zh": "程式語言",
+            "label_en": "Language",
+            "value": "Go"
+          },
+          {
+            "label_zh": "Forks",
+            "label_en": "Forks",
+            "value": "1,319"
+          },
+          {
+            "label_zh": "建立日期",
+            "label_en": "Created",
+            "value": "2026-12-24"
+          }
+        ],
+        "tags": [
+          "Go",
+          "AI 焦點"
+        ]
+      },
+      "source_zh": "出處：GitHub 專案 yetone/alma｜https://github.com/yetone/alma",
+      "source_en": "Source: GitHub yetone/alma | https://github.com/yetone/alma",
+      "source_url": "https://github.com/yetone/alma"
+    },
+    {
+      "index": 4,
+      "type": "repo",
+      "badge_zh": "04 / GitHub 新星 #3",
+      "badge_en": "04 / GitHub Star #3",
+      "title_zh": "anomalyco/bloodshot（⭐ 7,691）",
+      "title_en": "anomalyco/bloodshot (⭐ 7,691)",
+      "bullets_zh": [
+        "程式導向的電影工作室，以 Blood 語言編寫，整合 3D 建模、路徑追蹤與音訊混音，編譯為單一 5MB 原生二進位檔，無需外部依賴",
+        "主要開發語言為 C，目前累積 7,691 顆星與 463 次分支。"
+      ],
+      "bullets_en": [
+        "A code-first film studio written in Blood, integrating 3D modeling, path tracing, and audio mixing into a single 5MB native binary with no external dependencies.",
+        "Built with C, reaching 7,691 stars and 463 forks."
+      ],
+      "visual": {
+        "icon": "repo",
+        "accent": "#8B5CF6",
+        "metric_value": "⭐ 7,691",
+        "metric_label_zh": "全站熱門",
+        "metric_label_en": "Trending New Repo",
+        "sub_metrics": [
+          {
+            "label_zh": "程式語言",
+            "label_en": "Language",
+            "value": "C"
+          },
+          {
+            "label_zh": "Forks",
+            "label_en": "Forks",
+            "value": "463"
+          },
+          {
+            "label_zh": "建立日期",
+            "label_en": "Created",
+            "value": "2026-12-25"
+          }
+        ],
+        "tags": [
+          "C",
+          "全站熱門"
+        ]
+      },
+      "source_zh": "出處：GitHub 專案 anomalyco/bloodshot｜https://github.com/anomalyco/bloodshot",
+      "source_en": "Source: GitHub anomalyco/bloodshot | https://github.com/anomalyco/bloodshot",
+      "source_url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "index": 5,
+      "type": "repo",
+      "badge_zh": "05 / GitHub 新星 #4",
+      "badge_en": "05 / GitHub Star #4",
+      "title_zh": "context-dot-dev/blood-browser（⭐ 5,504）",
+      "title_en": "context-dot-dev/blood-browser (⭐ 5,504)",
+      "bullets_zh": [
+        "以 Blood 語言從零開發的無頭瀏覽器，整合 HTML、Markdown 與截圖功能，支援自動化爬取，單檔案 26MB 且無 Chromium 內建",
+        "主要開發語言為 JavaScript，目前累積 5,504 顆星與 430 次分支。"
+      ],
+      "bullets_en": [
+        "A headless browser written from scratch in Blood, integrating HTML, Markdown, and screenshot capabilities for automation, packaged as a single 26MB file without Chromium.",
+        "Built with JavaScript, reaching 5,504 stars and 430 forks."
+      ],
+      "visual": {
+        "icon": "repo",
+        "accent": "#10B981",
+        "metric_value": "⭐ 5,504",
+        "metric_label_zh": "AI 焦點",
+        "metric_label_en": "AI Spotlight",
+        "sub_metrics": [
+          {
+            "label_zh": "程式語言",
+            "label_en": "Language",
+            "value": "JavaScript"
+          },
+          {
+            "label_zh": "Forks",
+            "label_en": "Forks",
+            "value": "430"
+          },
+          {
+            "label_zh": "建立日期",
+            "label_en": "Created",
+            "value": "2026-12-25"
+          }
+        ],
+        "tags": [
+          "automation",
+          "blood",
+          "browser",
+          "cdp"
+        ]
+      },
+      "source_zh": "出處：GitHub 專案 context-dot-dev/blood-browser｜https://github.com/context-dot-dev/blood-browser",
+      "source_en": "Source: GitHub context-dot-dev/blood-browser | https://github.com/context-dot-dev/blood-browser",
+      "source_url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "index": 6,
+      "type": "news",
+      "badge_zh": "06 / AI 新聞焦點 #1",
+      "badge_en": "06 / AI News #1",
+      "title_zh": "企業花大錢導入 AI，卻不知道到底賺了沒？2027 年揭開數位勞動力的三大生存關卡 - CIO Taiwan",
+      "title_en": "企業花大錢導入 AI，卻不知道到底賺了沒？2027 年揭開數位勞動力的三大生存關卡 - CIO Taiwan",
+      "bullets_zh": [
+        "企業花大錢導入 AI，卻不知道到底賺了沒",
+        "2027 年揭開數位勞動力的三大生存關卡 CIO Taiwan",
+        "分類標籤：AI 產業動態｜報導來源：CIO Taiwan。"
+      ],
+      "bullets_en": [
+        "企業花大錢導入 AI，卻不知道到底賺了沒",
+        "2027 年揭開數位勞動力的三大生存關卡 CIO Taiwan",
+        "Category: AI Industry | Source: CIO Taiwan."
+      ],
+      "visual": {
+        "icon": "news",
+        "accent": "#10B981",
+        "metric_value": "AI 產業動態",
+        "metric_value_en": "AI Industry",
+        "metric_label_zh": "CIO Taiwan",
+        "metric_label_en": "CIO Taiwan",
+        "sub_metrics": [
+          {
+            "label_zh": "發布日期",
+            "label_en": "Published",
+            "value": "2026-12-30"
+          },
+          {
+            "label_zh": "原始語系",
+            "label_en": "Origin",
+            "value": "中文媒體"
+          }
+        ],
+        "tags": [
+          "AI 產業動態",
+          "CIO Taiwan"
+        ]
+      },
+      "source_zh": "出處：CIO Taiwan（2026-12-30）",
+      "source_en": "Source: CIO Taiwan (2026-12-30)",
+      "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBhMENNZ1dodDVUbWlnMmc5clRuSEtxYURJUnRySUpZaV9jOVdMQU52bU9Gbk8yYTRzeU5fQndSYzFlU25H?oc=5"
+    },
+    {
+      "index": 7,
+      "type": "news",
+      "badge_zh": "07 / AI 新聞焦點 #2",
+      "badge_en": "07 / AI News #2",
+      "title_zh": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute - Bloomberg",
+      "title_en": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute - Bloomberg",
+      "bullets_zh": [
+        "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute Bloomberg",
+        "分類標籤：前沿大模型｜報導來源：Bloomberg。"
+      ],
+      "bullets_en": [
+        "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute Bloomberg",
+        "Category: Frontier Models | Source: Bloomberg."
+      ],
+      "visual": {
+        "icon": "model",
+        "accent": "#3B82F6",
+        "metric_value": "前沿大模型",
+        "metric_value_en": "Frontier Models",
+        "metric_label_zh": "Bloomberg",
+        "metric_label_en": "Bloomberg",
+        "sub_metrics": [
+          {
+            "label_zh": "發布日期",
+            "label_en": "Published",
+            "value": "2026-12-30"
+          },
+          {
+            "label_zh": "原始語系",
+            "label_en": "Origin",
+            "value": "國際媒體"
+          }
+        ],
+        "tags": [
+          "前沿大模型",
+          "Bloomberg"
+        ]
+      },
+      "source_zh": "出處：Bloomberg（2026-12-30）",
+      "source_en": "Source: Bloomberg (2026-12-30)",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5"
+    },
+    {
+      "index": 8,
+      "type": "news",
+      "badge_zh": "08 / AI 新聞焦點 #3",
+      "badge_en": "08 / AI News #3",
+      "title_zh": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
+      "title_en": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
+      "bullets_zh": [
+        "SpaceX Skids After Report That Staff Cut Off From Anthropic Models Investor's Business Daily",
+        "分類標籤：算力與資本｜報導來源：Investor's Business Daily。"
+      ],
+      "bullets_en": [
+        "SpaceX Skids After Report That Staff Cut Off From Anthropic Models Investor's Business Daily",
+        "Category: Compute & Capital | Source: Investor's Business Daily."
+      ],
+      "visual": {
+        "icon": "chip",
+        "accent": "#06B6D4",
+        "metric_value": "算力與資本",
+        "metric_value_en": "Compute & Capital",
+        "metric_label_zh": "Investor's Business Daily",
+        "metric_label_en": "Investor's Business Daily",
+        "sub_metrics": [
+          {
+            "label_zh": "發布日期",
+            "label_en": "Published",
+            "value": "2026-12-30"
+          },
+          {
+            "label_zh": "原始語系",
+            "label_en": "Origin",
+            "value": "國際媒體"
+          }
+        ],
+        "tags": [
+          "算力與資本",
+          "Investor's Business Daily"
+        ]
+      },
+      "source_zh": "出處：Investor's Business Daily（2026-12-30）",
+      "source_en": "Source: Investor's Business Daily (2026-12-30)",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5"
+    },
+    {
+      "index": 9,
+      "type": "news",
+      "badge_zh": "09 / AI 新聞焦點 #4",
+      "badge_en": "09 / AI News #4",
+      "title_zh": "矽谷科技巨頭押注人腦融合AI 腦機介面新創獲2.5億美元投資 - Yahoo股市",
+      "title_en": "矽谷科技巨頭押注人腦融合AI 腦機介面新創獲2.5億美元投資 - Yahoo股市",
+      "bullets_zh": [
+        "矽谷科技巨頭押注人腦融合AI 腦機介面新創獲2.5億美元投資 Yahoo股市",
+        "分類標籤：算力與資本｜報導來源：Yahoo股市。"
+      ],
+      "bullets_en": [
+        "矽谷科技巨頭押注人腦融合AI 腦機介面新創獲2.5億美元投資 Yahoo股市",
+        "Category: Compute & Capital | Source: Yahoo股市."
+      ],
+      "visual": {
+        "icon": "chip",
+        "accent": "#06B6D4",
+        "metric_value": "算力與資本",
+        "metric_value_en": "Compute & Capital",
+        "metric_label_zh": "Yahoo股市",
+        "metric_label_en": "Yahoo股市",
+        "sub_metrics": [
+          {
+            "label_zh": "發布日期",
+            "label_en": "Published",
+            "value": "2026-12-30"
+          },
+          {
+            "label_zh": "原始語系",
+            "label_en": "Origin",
+            "value": "中文媒體"
+          }
+        ],
+        "tags": [
+          "算力與資本",
+          "Yahoo股市"
+        ]
+      },
+      "source_zh": "出處：Yahoo股市（2026-12-30）",
+      "source_en": "Source: Yahoo股市 (2026-12-30)",
+      "source_url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOT3BYb05MMU1IM0dEbndMSm9zbVdsR1FxVzhxX0d1M000UEx1VzBBLXM2TlhZXy1mNzdGUDBRaU56Q0FTT3ZZeFg3aGhBM1Q5Sk5rRVl3bXdDZkdIYXl3emNVdnF4QTQ2ZUxtX1pLSmtEbVVudlk5bFN5QWhuY3lBbU1UTU05azdTeXdoZzI5cnpTYXNOR1lLejBWSUsyX2FzWC0zaDNObTZ3VFZGLTE1aGZScXVCYm1kRHpfa0pMNUZKV2VwcFp3UjBCakdyU1VtNWJBbGZ4WGt4d3N6ZGVLdkkzdEdiNW0tNlRnMk11WXhROVE3WEljdVljcUJBRjdXUWZ2REtWRHl5Y3llSkd1REk2V2pPaHJ4YVh3cjVqSER1TzNFX3RubElXNmRvaTEydjZoeUY3em9POW5rQ0lVV2k2UnBnZERaLXpjYXVoUlkyRHVRRmhzZTVCR2dxeVNRbUhtU3h3WTZ5cHR6ajB2dHluelZ5QzlaRWdnLWNlM0xfUjA?oc=5"
+    },
+    {
+      "index": 10,
+      "type": "summary",
+      "badge_zh": "10 / 總結與展望",
+      "badge_en": "10 / Key Takeaways",
+      "title_zh": "今日 AI 觀察總結與行動建議（2026-12-31）",
+      "title_en": "Daily Takeaways & What to Watch (2026-12-31)",
+      "bullets_zh": [
+        "開源趨勢：今日前 8 名新專案以 Rust, Go, C, JavaScript 為主力，最高星數達 13,157 顆星。",
+        "SpaceX Anthropic 接入恢復：Elon Musk 證實 SpaceX 恢復 Anthropic 模型存取，結束爭議。",
+        "SpaceX 股價受挫：報告指員工被切斷 Anthropic 模型存取，導致 SpaceX 股價下滑。",
+        "建議行動：可點選 WebUI 追蹤有興趣的開源倉庫，並持續透過每日 02:00 自動日報掌握最新變化。"
+      ],
+      "bullets_en": [
+        "Open-Source Pulse: Top 8 new repos led by Rust, Go, C, JavaScript, peaking at 13,157 stars.",
+        "SpaceX restores Anthropic model access after dispute, with Elon Musk confirming resolution.",
+        "SpaceX stock dips as reports reveal employee model access cuts, directly impacting market value.",
+        "Next Step: Bookmark key repositories on the WebUI and review tomorrow's automated 02:00 briefing."
+      ],
+      "visual": {
+        "icon": "rocket",
+        "accent": "#22D3EE",
+        "metric_value": "10 / 10",
+        "metric_label_zh": "每日自動更新・02:00",
+        "metric_label_en": "Auto-Updated Daily 02:00",
+        "sub_metrics": [
+          {
+            "label_zh": "熱門語言",
+            "label_en": "Top Langs",
+            "value": "Rust, Go"
+          },
+          {
+            "label_zh": "推播管道",
+            "label_en": "Delivery",
+            "value": "WebUI + TG"
+          }
+        ],
+        "tags": [
+          "Rust",
+          "Go",
+          "C",
+          "JavaScript"
+        ]
+      },
+      "source_zh": "出處：GitHub API・Google News・TechCrunch・The Verge・Hacker News｜https://hunglinchen2003.github.io/ai-daily-report",
+      "source_en": "Sources: GitHub API, Google News, TechCrunch, The Verge, Hacker News | https://hunglinchen2003.github.io/ai-daily-report",
+      "source_url": "https://hunglinchen2003.github.io/ai-daily-report"
+    }
+  ],
+  "pptx_file": "slides/2026-12-31.pptx"
 }
