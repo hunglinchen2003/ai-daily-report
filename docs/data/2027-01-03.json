@@ -1,0 +1,843 @@
+{
+  "date": "2027-01-03",
+  "generated_at": "2027-01-03T02:01:02+08:00",
+  "model": "qwen3:30b",
+  "briefing": "【今日 AI 趨勢快評】  \n美中 AI 監管對抗持續升溫，美國祭出史上最嚴晶片出口管制，大陸法規延伸境外監管；OpenAI Altman 警告 AI 已達關鍵轉折點，呼籲強化安全框架。技術層面，GitHub 新星專案聚焦資源效率突破，展現跨平台整合與低開銷創新趨勢。\n\n【GitHub 新星精選】  \n• **zhinea/tinydroid (6142)**：50 MB RAM 運行 Android 11 應用，資源消耗僅 6 MB，對比傳統模擬器節省 99.8% 資源。  \n• **DeadInternetStudios/wet-pixels (5996)**：AI 驅動像素藝術工具，支援實時 3D 光照與天氣系統，無縫整合遊戲引擎開發流程。  \n• **everettjf/PocketNT (5993)**：Android 原生執行 Windows 程式，ARM64 直接運行，無需虛擬機或翻譯器，降低運行複雜度。  \n• **NarYuki/Droidmony (3872)**：ARM64 Android 手機直接運行 HarmonyOS，支援開發測試與系統兼容，拓展設備應用場景。\n\n【AI 焦點新聞】  \n• 大陸人工智能法擴大監管範圍至境外，防範 AI 失控，業界憂心全球科技合作受阻。  \n• 美國實施嚴格 AI 出口管制，中國回應將反制，全球晶片供應鏈緊繃加劇。  \n• OpenAI Altman 強調 AI 已達「關鍵轉折點」，亟需建立強制性安全監管框架。  \n• 美國候任眾議長倡議暫停前沿 AI 模型開發，引發產業對技術過度發展的辯論。  \n• Lifetime 服務提供 ChatGPT、Claude 等 320+ AI 模型終身存取，價格僅 $60（原價 $499），引爆免費方案熱潮。",
+  "briefing_en": "[Today's AI Trend Summary]  \nU.S.-China AI regulatory tensions escalate as the U.S. imposes its strictest chip export controls, while Mainland regulations extend overseas oversight. OpenAI’s Altman warns AI has reached a **critical inflection point**, urging stronger safety frameworks. Technically, GitHub’s rising projects spotlight resource efficiency, showcasing cross-platform integration and low-cost innovation.  \n\n[Top New GitHub Projects]  \n• **zhinea/tinydroid (6142)**: Runs Android 11 apps on 50 MB RAM (6 MB consumption), saving **99.8% resources** vs. traditional emulators.  \n• **DeadInternetStudios/wet-pixels (5996)**: AI-powered pixel art tool with real-time 3D lighting/weather, seamless game engine integration.  \n• **everettjf/PocketNT (5993)**: Executes Windows apps natively on Android (ARM64), **no VM or translator** needed.  \n• **NarYuki/Droidmony (3872)**: Runs HarmonyOS directly on ARM64 Android devices for development and compatibility testing.  \n\n[Top AI News]  \n• Mainland AI law expands overseas监管, raising fears of **global tech collaboration slowdown**.  \n• U.S. tightens AI export controls; China vows countermeasures, **intensifying chip supply chain tensions**.  \n• OpenAI’s Altman stresses need for **mandatory safety frameworks** as AI hits a pivotal moment.  \n• U.S. incoming House Speaker proposes halting advanced AI development, sparking debate on **tech overreach**.  \n• Lifetime service offers **lifetime access to 320+ models** (ChatGPT, Claude etc.) for $60 (vs. $499), triggering a **free-tier frenzy**.",
+  "slides": [
+    {
+      "index": 1,
+      "type": "overview",
+      "badge_zh": "01 / 今日趨勢總覽",
+      "badge_en": "01 / Daily Overview",
+      "title_zh": "AI 新聞與 GitHub 每日快報｜2027-01-03",
+      "title_en": "AI News & GitHub Daily Briefing | 2027-01-03",
+      "bullets_zh": [
+        "美中 AI 監管對抗持續升溫，美國祭出史上最嚴晶片出口管制，大陸法規延伸境外監管；OpenAI Altman 警告 AI 已達關鍵轉折點，呼籲強化安全框架",
+        "技術層面，GitHub 新星專案聚焦資源效率突破，展現跨平台整合與低開銷創新趨勢"
+      ],
+      "bullets_en": [
+        "U.S.-China AI regulatory tensions escalate as the U.S.",
+        "imposes its strictest chip export controls, while Mainland regulations extend overseas oversight.",
+        "OpenAI’s Altman warns AI has reached a critical inflection point, urging stronger safety frameworks."
+      ],
+      "visual": {
+        "icon": "radar",
+        "accent": "#6366F1",
+        "metric_value": "34,119",
+        "metric_label_zh": "本日收錄專案總星數",
+        "metric_label_en": "Total Repo Stars Today",
+        "sub_metrics": [
+          {
+            "label_zh": "GitHub 新星",
+            "label_en": "New Repos",
+            "value": "8"
+          },
+          {
+            "label_zh": "AI 焦點新聞",
+            "label_en": "AI News",
+            "value": "12"
+          },
+          {
+            "label_zh": "摘要模型",
+            "label_en": "Local LLM",
+            "value": "qwen3:30b"
+          }
+        ],
+        "tags": [
+          "GitHub Trending",
+          "AI News",
+          "Local Ollama"
+        ]
+      },
+      "source_zh": "出處：AI 新聞與 GitHub 每日快報系統（本機 Ollama qwen3:30b 自動彙整）",
+      "source_en": "Source: AI News & GitHub Daily Report (Summarized by local Ollama qwen3:30b)",
+      "source_url": "https://hunglinchen2003.github.io/ai-daily-report"
+    },
+    {
+      "index": 2,
+      "type": "repo",
+      "badge_zh": "02 / GitHub 新星 #1",
+      "badge_en": "02 / GitHub Star #1",
+      "title_zh": "zhinea/tinydroid（⭐ 6,142）",
+      "title_en": "zhinea/tinydroid (⭐ 6,142)",
+      "bullets_zh": [
+        "Tinydroid 是一款在 50 MB RAM 中運行的完整 Android 模擬器，無需虛擬機即可在 Windows、Linux 和瀏覽器中直接執行 Android 11 應用程式",
+        "其核心技術為兼容層設計，類似 Wine，大幅降低資源消耗（僅需 6 MB RAM，對比 Android Studio 模擬器的 2,962 MB）"
+      ],
+      "bullets_en": [
+        "Tinydroid is a full Android emulator running in 50 MB of RAM, executing Android 11 apps directly without a VM on Windows, Linux, and in the browser.",
+        "Its core technology is a compatibility layer (like Wine), using only 6 MB RAM (vs.",
+        "2,962 MB in Android Studio's emulator)."
+      ],
+      "visual": {
+        "icon": "repo",
+        "accent": "#F59E0B",
+        "metric_value": "⭐ 6,142",
+        "metric_label_zh": "全站熱門",
+        "metric_label_en": "Trending New Repo",
+        "sub_metrics": [
+          {
+            "label_zh": "程式語言",
+            "label_en": "Language",
+            "value": "Rust"
+          },
+          {
+            "label_zh": "Forks",
+            "label_en": "Forks",
+            "value": "641"
+          },
+          {
+            "label_zh": "建立日期",
+            "label_en": "Created",
+            "value": "2026-12-28"
+          }
+        ],
+        "tags": [
+          "adb",
+          "android",
+          "android-emulator",
+          "arm64"
+        ]
+      },
+      "source_zh": "出處：GitHub 專案 zhinea/tinydroid｜https://github.com/zhinea/tinydroid",
+      "source_en": "Source: GitHub zhinea/tinydroid | https://github.com/zhinea/tinydroid",
+      "source_url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "index": 3,
+      "type": "repo",
+      "badge_zh": "03 / GitHub 新星 #2",
+      "badge_en": "03 / GitHub Star #2",
+      "title_zh": "DeadInternetStudios/wet-pixels（⭐ 5,996）",
+      "title_en": "DeadInternetStudios/wet-pixels (⭐ 5,996)",
+      "bullets_zh": [
+        "Wet Pixels 是一款 AI 驅動的像素藝術工具，支援實時 3D 光照與天氣效果，可無縫整合至 Godot 等遊戲引擎",
+        "其核心亮點在於將像素圖像轉化為智慧物件，並提供動態光影與天氣系統，大幅簡化像素藝術遊戲開發流程"
+      ],
+      "bullets_en": [
+        "Wet Pixels is an AI-powered pixel art toolkit with real-time 3D lighting and weather effects, seamlessly integrating into engines like Godot.",
+        "Its core feature turns pixel art into smart objects, enabling dynamic lighting and weather systems to streamline pixel art game development."
+      ],
+      "visual": {
+        "icon": "repo",
+        "accent": "#06B6D4",
+        "metric_value": "⭐ 5,996",
+        "metric_label_zh": "AI 焦點",
+        "metric_label_en": "AI Spotlight",
+        "sub_metrics": [
+          {
+            "label_zh": "程式語言",
+            "label_en": "Language",
+            "value": "Python"
+          },
+          {
+            "label_zh": "Forks",
+            "label_en": "Forks",
+            "value": "312"
+          },
+          {
+            "label_zh": "建立日期",
+            "label_en": "Created",
+            "value": "2026-12-30"
+          }
+        ],
+        "tags": [
+          "2d-graphics",
+          "agent-skills",
+          "ai-agents",
+          "aseprite"
+        ]
+      },
+      "source_zh": "出處：GitHub 專案 DeadInternetStudios/wet-pixels｜https://github.com/DeadInternetStudios/wet-pixels",
+      "source_en": "Source: GitHub DeadInternetStudios/wet-pixels | https://github.com/DeadInternetStudios/wet-pixels",
+      "source_url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "index": 4,
+      "type": "repo",
+      "badge_zh": "04 / GitHub 新星 #3",
+      "badge_en": "04 / GitHub Star #3",
+      "title_zh": "everettjf/PocketNT（⭐ 5,993）",
+      "title_en": "everettjf/PocketNT (⭐ 5,993)",
+      "bullets_zh": [
+        "PocketNT 讓 Android 設備原生執行 Windows 程式（ARM64 直接運行，x64/x86 透過 Windows 內建翻譯器），無需虛擬機",
+        "其核心技術為使用者模式 NT 核心，直接載入未修改的 Windows 程式與 DLL，大幅降低資源消耗與運行複雜度"
+      ],
+      "bullets_en": [
+        "PocketNT runs Windows apps natively on Android (ARM64) or via Windows' own translator (x64/x86) without a VM.",
+        "Its core tech is a user-mode NT kernel that loads unmodified Windows apps and DLLs directly, minimizing resource usage and complexity."
+      ],
+      "visual": {
+        "icon": "repo",
+        "accent": "#8B5CF6",
+        "metric_value": "⭐ 5,993",
+        "metric_label_zh": "全站熱門",
+        "metric_label_en": "Trending New Repo",
+        "sub_metrics": [
+          {
+            "label_zh": "程式語言",
+            "label_en": "Language",
+            "value": "C++"
+          },
+          {
+            "label_zh": "Forks",
+            "label_en": "Forks",
+            "value": "462"
+          },
+          {
+            "label_zh": "建立日期",
+            "label_en": "Created",
+            "value": "2026-12-26"
+          }
+        ],
+        "tags": [
+          "android",
+          "arm64",
+          "compatibility-layer",
+          "direct3d"
+        ]
+      },
+      "source_zh": "出處：GitHub 專案 everettjf/PocketNT｜https://github.com/everettjf/PocketNT",
+      "source_en": "Source: GitHub everettjf/PocketNT | https://github.com/everettjf/PocketNT",
+      "source_url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "index": 5,
+      "type": "repo",
+      "badge_zh": "05 / GitHub 新星 #4",
+      "badge_en": "05 / GitHub Star #4",
+      "title_zh": "NarYuki/Droidmony（⭐ 3,872）",
+      "title_en": "NarYuki/Droidmony (⭐ 3,872)",
+      "bullets_zh": [
+        "Droidmony 是一款在 ARM64 Android 手機上無需虛擬機或 Root 機制運行 HarmonyOS 的應用程式，直接利用手機 CPU 執行系統程式",
+        "其核心技術為替換核心層，支援 HUAWEI HarmonyOS 7 及 MateBook Pro 桌面版，適用於 HarmonyOS 開發與測試場景"
+      ],
+      "bullets_en": [
+        "Droidmony runs HarmonyOS 7 directly on ARM64 Android phones without VM or root, using the phone's CPU.",
+        "Its core tech replaces the kernel layer, supporting Huawei's HarmonyOS 7 and MateBook Pro desktop, ideal for HarmonyOS development and testing."
+      ],
+      "visual": {
+        "icon": "repo",
+        "accent": "#10B981",
+        "metric_value": "⭐ 3,872",
+        "metric_label_zh": "全站熱門",
+        "metric_label_en": "Trending New Repo",
+        "sub_metrics": [
+          {
+            "label_zh": "程式語言",
+            "label_en": "Language",
+            "value": "Kotlin"
+          },
+          {
+            "label_zh": "Forks",
+            "label_en": "Forks",
+            "value": "359"
+          },
+          {
+            "label_zh": "建立日期",
+            "label_en": "Created",
+            "value": "2026-12-28"
+          }
+        ],
+        "tags": [
+          "Kotlin",
+          "全站熱門"
+        ]
+      },
+      "source_zh": "出處：GitHub 專案 NarYuki/Droidmony｜https://github.com/NarYuki/Droidmony",
+      "source_en": "Source: GitHub NarYuki/Droidmony | https://github.com/NarYuki/Droidmony",
+      "source_url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "index": 6,
+      "type": "news",
+      "badge_zh": "06 / AI 新聞焦點 #1",
+      "badge_en": "06 / AI News #1",
+      "title_zh": "大陸人工智能法邁步防 AI 失控 監管範圍延伸境外 業界關注 - 經濟日報",
+      "title_en": "大陸人工智能法邁步防 AI 失控 監管範圍延伸境外 業界關注 - 經濟日報",
+      "bullets_zh": [
+        "大陸人工智能法邁步防 AI 失控 監管範圍延伸境外 業界關注 經濟日報",
+        "分類標籤：法規與治理｜報導來源：經濟日報。"
+      ],
+      "bullets_en": [
+        "大陸人工智能法邁步防 AI 失控 監管範圍延伸境外 業界關注 經濟日報",
+        "Category: AI Policy | Source: 經濟日報."
+      ],
+      "visual": {
+        "icon": "policy",
+        "accent": "#F59E0B",
+        "metric_value": "法規與治理",
+        "metric_value_en": "AI Policy",
+        "metric_label_zh": "經濟日報",
+        "metric_label_en": "經濟日報",
+        "sub_metrics": [
+          {
+            "label_zh": "發布日期",
+            "label_en": "Published",
+            "value": "2027-01-02"
+          },
+          {
+            "label_zh": "原始語系",
+            "label_en": "Origin",
+            "value": "中文媒體"
+          }
+        ],
+        "tags": [
+          "法規與治理",
+          "經濟日報"
+        ]
+      },
+      "source_zh": "出處：經濟日報（2027-01-02）",
+      "source_en": "Source: 經濟日報 (2027-01-02)",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KOGU5dFhfaFVmMHQxSkRVVWtvVHppZkhORzF1UG0xMTNPVEItZmJFckMwRk5UdGhXZHgtYWdLQl9OZkJKZkJEY042cFpTOUZjdmo5R2pwZWtWUdIBX0FVX3lxTE5xcmtHbHBfWExna2tTQ2JPLXNnZW5vR21sMkNZY1pRMjJyajRldFc5WlRhWS0tT1RlTzVGcHM4dlFyWC1yQ1JLWUNScWJseFFsTGlsdzhkRHhyRlRXa3Iw?oc=5"
+    },
+    {
+      "index": 7,
+      "type": "news",
+      "badge_zh": "07 / AI 新聞焦點 #2",
+      "badge_en": "07 / AI News #2",
+      "title_zh": "美中晶片冷戰升級！美國祭出史上最嚴 AI 出口管制，中國放話報復、全球科技供應鏈緊繃 - CMoney投資網誌",
+      "title_en": "美中晶片冷戰升級！美國祭出史上最嚴 AI 出口管制，中國放話報復、全球科技供應鏈緊繃 - CMoney投資網誌",
+      "bullets_zh": [
+        "美中晶片冷戰升級",
+        "美國祭出史上最嚴 AI 出口管制，中國放話報復、全球科技供應鏈緊繃 CMoney投資網誌",
+        "分類標籤：算力與資本｜報導來源：CMoney投資網誌。"
+      ],
+      "bullets_en": [
+        "美中晶片冷戰升級",
+        "美國祭出史上最嚴 AI 出口管制，中國放話報復、全球科技供應鏈緊繃 CMoney投資網誌",
+        "Category: Compute & Capital | Source: CMoney投資網誌."
+      ],
+      "visual": {
+        "icon": "chip",
+        "accent": "#06B6D4",
+        "metric_value": "算力與資本",
+        "metric_value_en": "Compute & Capital",
+        "metric_label_zh": "CMoney投資網誌",
+        "metric_label_en": "CMoney投資網誌",
+        "sub_metrics": [
+          {
+            "label_zh": "發布日期",
+            "label_en": "Published",
+            "value": "2027-01-02"
+          },
+          {
+            "label_zh": "原始語系",
+            "label_en": "Origin",
+            "value": "中文媒體"
+          }
+        ],
+        "tags": [
+          "算力與資本",
+          "CMoney投資網誌"
+        ]
+      },
+      "source_zh": "出處：CMoney投資網誌（2027-01-02）",
+      "source_en": "Source: CMoney投資網誌 (2027-01-02)",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSHBMRlFJek4wbGFiOXl6eW5OREFSdUNKbHZ5Y2dzZGFuTnRiNUFKSnJpY0RaSzM2NjR4NEc0RWg2UmtBZFdNenRuMzBKT0FMUkppZVFwX3BWbi1Udlc5V1E2cTJWb09PYzgyWHM0UktaSllNUUctUGpFRG5EN09uUTEwVnU2VG93QzdiVGhn?oc=5"
+    },
+    {
+      "index": 8,
+      "type": "news",
+      "badge_zh": "08 / AI 新聞焦點 #3",
+      "badge_en": "08 / AI News #3",
+      "title_zh": "Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws - Reuters",
+      "title_en": "Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws - Reuters",
+      "bullets_zh": [
+        "Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws Reuters",
+        "分類標籤：法規與治理｜報導來源：Reuters。"
+      ],
+      "bullets_en": [
+        "Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws Reuters",
+        "Category: AI Policy | Source: Reuters."
+      ],
+      "visual": {
+        "icon": "policy",
+        "accent": "#F59E0B",
+        "metric_value": "法規與治理",
+        "metric_value_en": "AI Policy",
+        "metric_label_zh": "Reuters",
+        "metric_label_en": "Reuters",
+        "sub_metrics": [
+          {
+            "label_zh": "發布日期",
+            "label_en": "Published",
+            "value": "2027-01-02"
+          },
+          {
+            "label_zh": "原始語系",
+            "label_en": "Origin",
+            "value": "國際媒體"
+          }
+        ],
+        "tags": [
+          "法規與治理",
+          "Reuters"
+        ]
+      },
+      "source_zh": "出處：Reuters（2027-01-02）",
+      "source_en": "Source: Reuters (2027-01-02)",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVm9IYW5pRVA1RlZrRGFmcFphek5CX25zbFB4VHFWdVVTdHBKdlgxZlg5UmVWWkl1Z0JrMWlJam1MbmRJNlk0U2s1b1JyaXJUWlFYWjJMOEpTdWRXQWhQZlpORTUzX1lLa09ieEhZUjB0QXBRbzlnUWNSRzNqMWdsbUQyM3lHbzM1TnJ6M3kxenFNQUFlZEgwaEo0c3N0YlFnWnd2NjltaTFtSVlIdmRTYldKVEtabmpobG9RSTVn?oc=5"
+    },
+    {
+      "index": 9,
+      "type": "news",
+      "badge_zh": "09 / AI 新聞焦點 #4",
+      "badge_en": "09 / AI News #4",
+      "title_zh": "OpenAI’s Altman warns AI has reached turning point, urges stronger oversight - The North State Journal",
+      "title_en": "OpenAI’s Altman warns AI has reached turning point, urges stronger oversight - The North State Journal",
+      "bullets_zh": [
+        "OpenAI’s Altman warns AI has reached turning point, urges stronger oversight The North State Journal",
+        "分類標籤：前沿大模型｜報導來源：The North State Journal。"
+      ],
+      "bullets_en": [
+        "OpenAI’s Altman warns AI has reached turning point, urges stronger oversight The North State Journal",
+        "Category: Frontier Models | Source: The North State Journal."
+      ],
+      "visual": {
+        "icon": "model",
+        "accent": "#3B82F6",
+        "metric_value": "前沿大模型",
+        "metric_value_en": "Frontier Models",
+        "metric_label_zh": "The North State Journal",
+        "metric_label_en": "The North State Journal",
+        "sub_metrics": [
+          {
+            "label_zh": "發布日期",
+            "label_en": "Published",
+            "value": "2027-01-02"
+          },
+          {
+            "label_zh": "原始語系",
+            "label_en": "Origin",
+            "value": "國際媒體"
+          }
+        ],
+        "tags": [
+          "前沿大模型",
+          "The North State Journal"
+        ]
+      },
+      "source_zh": "出處：The North State Journal（2027-01-02）",
+      "source_en": "Source: The North State Journal (2027-01-02)",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlRXA5RGs1SE9BYndUT2FtNjBTa1NBazBVOXlyQlF3Y0JRY2FaTl9yM0p1SzVmYnctazJ1RVM2SHcyanpKUXg3S2tvYTd1N3RkZjN4X3VhOG9rZUpENVdCNzRjVURyVEJFMkdHUEpuUDRMMWlqX0Q0RQ?oc=5"
+    },
+    {
+      "index": 10,
+      "type": "summary",
+      "badge_zh": "10 / 總結與展望",
+      "badge_en": "10 / Key Takeaways",
+      "title_zh": "今日 AI 觀察總結與行動建議（2027-01-03）",
+      "title_en": "Daily Takeaways & What to Watch (2027-01-03)",
+      "bullets_zh": [
+        "開源趨勢：今日前 8 名新專案以 Rust, Python, C++, Kotlin 為主力，最高星數達 6,142 顆星。",
+        "大陸人工智能法擴大監管範圍至境外，防範 AI 失控，業界憂心全球科技合作受阻。",
+        "美國實施嚴格 AI 出口管制，中國回應將反制，全球晶片供應鏈緊繃加劇。",
+        "建議行動：可點選 WebUI 追蹤有興趣的開源倉庫，並持續透過每日 02:00 自動日報掌握最新變化。"
+      ],
+      "bullets_en": [
+        "Open-Source Pulse: Top 8 new repos led by Rust, Python, C++, Kotlin, peaking at 6,142 stars.",
+        "Mainland AI law expands overseas监管, raising fears of global tech collaboration slowdown.",
+        "U.S. tightens AI export controls; China vows countermeasures, intensifying chip supply chain tensions.",
+        "Next Step: Bookmark key repositories on the WebUI and review tomorrow's automated 02:00 briefing."
+      ],
+      "visual": {
+        "icon": "rocket",
+        "accent": "#22D3EE",
+        "metric_value": "10 / 10",
+        "metric_label_zh": "每日自動更新・02:00",
+        "metric_label_en": "Auto-Updated Daily 02:00",
+        "sub_metrics": [
+          {
+            "label_zh": "熱門語言",
+            "label_en": "Top Langs",
+            "value": "Rust, Python"
+          },
+          {
+            "label_zh": "推播管道",
+            "label_en": "Delivery",
+            "value": "WebUI + TG"
+          }
+        ],
+        "tags": [
+          "Rust",
+          "Python",
+          "C++",
+          "Kotlin"
+        ]
+      },
+      "source_zh": "出處：GitHub API・Google News・TechCrunch・The Verge・Hacker News｜https://hunglinchen2003.github.io/ai-daily-report",
+      "source_en": "Sources: GitHub API, Google News, TechCrunch, The Verge, Hacker News | https://hunglinchen2003.github.io/ai-daily-report",
+      "source_url": "https://hunglinchen2003.github.io/ai-daily-report"
+    }
+  ],
+  "pptx_file": "slides/2027-01-03.pptx",
+  "stats": {
+    "repo_count": 8,
+    "news_count": 12,
+    "total_stars": 34119
+  },
+  "repos": [
+    {
+      "name": "tinydroid",
+      "full_name": "zhinea/tinydroid",
+      "html_url": "https://github.com/zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "stars": 6142,
+      "forks": 641,
+      "language": "Rust",
+      "topics": [
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator",
+        "jit",
+        "lightweight",
+        "low-memory",
+        "rust",
+        "webassembly"
+      ],
+      "created_at": "2026-12-28T04:20:34Z",
+      "updated_at": "2027-01-02T17:59:46Z",
+      "default_branch": "main",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/79736504?v=4",
+      "category": "全站熱門",
+      "ai_intro": "Tinydroid 是一款在 50 MB RAM 中運行的完整 Android 模擬器，無需虛擬機即可在 Windows、Linux 和瀏覽器中直接執行 Android 11 應用程式。其核心技術為兼容層設計，類似 Wine，大幅降低資源消耗（僅需 6 MB RAM，對比 Android Studio 模擬器的 2,962 MB）。",
+      "ai_intro_en": "Tinydroid is a full Android emulator running in 50 MB of RAM, executing Android 11 apps directly without a VM on Windows, Linux, and in the browser. Its core technology is a compatibility layer (like Wine), using only 6 MB RAM (vs. 2,962 MB in Android Studio's emulator)."
+    },
+    {
+      "name": "wet-pixels",
+      "full_name": "DeadInternetStudios/wet-pixels",
+      "html_url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "stars": 5996,
+      "forks": 312,
+      "language": "Python",
+      "topics": [
+        "2d-graphics",
+        "agent-skills",
+        "ai-agents",
+        "aseprite",
+        "claude-code",
+        "codex",
+        "dynamic-lighting",
+        "game-art",
+        "game-development",
+        "gamedev",
+        "godot",
+        "godot4",
+        "normal-mapping",
+        "pillow",
+        "pixel-art",
+        "python",
+        "sprite-animation",
+        "sprite-sheet",
+        "sprites",
+        "weather-effects"
+      ],
+      "created_at": "2026-12-30T17:21:59Z",
+      "updated_at": "2027-01-02T17:59:54Z",
+      "default_branch": "main",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/132347856?v=4",
+      "category": "AI 焦點",
+      "ai_intro": "Wet Pixels 是一款 AI 驅動的像素藝術工具，支援實時 3D 光照與天氣效果，可無縫整合至 Godot 等遊戲引擎。其核心亮點在於將像素圖像轉化為智慧物件，並提供動態光影與天氣系統，大幅簡化像素藝術遊戲開發流程。",
+      "ai_intro_en": "Wet Pixels is an AI-powered pixel art toolkit with real-time 3D lighting and weather effects, seamlessly integrating into engines like Godot. Its core feature turns pixel art into smart objects, enabling dynamic lighting and weather systems to streamline pixel art game development."
+    },
+    {
+      "name": "PocketNT",
+      "full_name": "everettjf/PocketNT",
+      "html_url": "https://github.com/everettjf/PocketNT",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "stars": 5993,
+      "forks": 462,
+      "language": "C++",
+      "topics": [
+        "android",
+        "arm64",
+        "compatibility-layer",
+        "direct3d",
+        "emulation",
+        "kernel",
+        "nt-kernel",
+        "vulkan",
+        "windows",
+        "windows-11",
+        "windows-on-arm",
+        "x64",
+        "x86"
+      ],
+      "created_at": "2026-12-26T01:02:34Z",
+      "updated_at": "2027-01-02T17:55:29Z",
+      "default_branch": "main",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/1665109?v=4",
+      "category": "全站熱門",
+      "ai_intro": "PocketNT 讓 Android 設備原生執行 Windows 程式（ARM64 直接運行，x64/x86 透過 Windows 內建翻譯器），無需虛擬機。其核心技術為使用者模式 NT 核心，直接載入未修改的 Windows 程式與 DLL，大幅降低資源消耗與運行複雜度。",
+      "ai_intro_en": "PocketNT runs Windows apps natively on Android (ARM64) or via Windows' own translator (x64/x86) without a VM. Its core tech is a user-mode NT kernel that loads unmodified Windows apps and DLLs directly, minimizing resource usage and complexity."
+    },
+    {
+      "name": "Droidmony",
+      "full_name": "NarYuki/Droidmony",
+      "html_url": "https://github.com/NarYuki/Droidmony",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "stars": 3872,
+      "forks": 359,
+      "language": "Kotlin",
+      "topics": [],
+      "created_at": "2026-12-28T08:05:24Z",
+      "updated_at": "2027-01-02T17:54:38Z",
+      "default_branch": "main",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/119187792?v=4",
+      "category": "全站熱門",
+      "ai_intro": "Droidmony 是一款在 ARM64 Android 手機上無需虛擬機或 Root 機制運行 HarmonyOS 的應用程式，直接利用手機 CPU 執行系統程式。其核心技術為替換核心層，支援 HUAWEI HarmonyOS 7 及 MateBook Pro 桌面版，適用於 HarmonyOS 開發與測試場景。",
+      "ai_intro_en": "Droidmony runs HarmonyOS 7 directly on ARM64 Android phones without VM or root, using the phone's CPU. Its core tech replaces the kernel layer, supporting Huawei's HarmonyOS 7 and MateBook Pro desktop, ideal for HarmonyOS development and testing."
+    },
+    {
+      "name": "Trapman",
+      "full_name": "colombo-77/Trapman",
+      "html_url": "https://github.com/colombo-77/Trapman",
+      "description": "Endless honeypot maze for AI attack agents",
+      "stars": 3281,
+      "forks": 490,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception",
+        "cybersecurity",
+        "deception",
+        "honeynet",
+        "honeypot",
+        "nodejs",
+        "tarpit",
+        "threat-intelligence"
+      ],
+      "created_at": "2026-12-28T20:59:58Z",
+      "updated_at": "2027-01-02T17:59:59Z",
+      "default_branch": "main",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/62880703?v=4",
+      "category": "AI 焦點",
+      "ai_intro": "Trapman 是一個無限蜜罐迷宮，專為 AI 擊破代理設計，透過動態服務與資訊洩露延長攻擊者時間。其核心技術為確定性低互動蜜網，無需真實系統或外部連線，可有效消耗 AI 擊擊者的資源與 Token。",
+      "ai_intro_en": "Trapman is an infinite honeypot maze for AI attack agents, wasting their time and tokens via dynamic service leaks. Its core tech is a deterministic low-interaction honeynet with no real system, effectively consuming AI attackers' resources."
+    },
+    {
+      "name": "gln",
+      "full_name": "constantterm/gln",
+      "html_url": "https://github.com/constantterm/gln",
+      "description": "",
+      "stars": 3179,
+      "forks": 666,
+      "language": "Lean",
+      "topics": [],
+      "created_at": "2026-12-29T06:10:22Z",
+      "updated_at": "2027-01-02T17:20:41Z",
+      "default_branch": "main",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/375011991?v=4",
+      "category": "全站熱門",
+      "ai_intro": "gln 是一個基於 Lean 語言的數學研究專案，專注於數域上 GL_n 的 Langlands 轉換、Ramanujan 與 Selberg 等數論問題，提供高階數學理論的程式化實現與探索。",
+      "ai_intro_en": "gln is a Lean-based math project focused on Langlands reciprocity for GL_n over number fields, Ramanujan, Selberg, and other advanced number theory problems, offering formalized implementations for mathematical exploration."
+    },
+    {
+      "name": "NatuPy",
+      "full_name": "mino-minomushi/NatuPy",
+      "html_url": "https://github.com/mino-minomushi/NatuPy",
+      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "stars": 2990,
+      "forks": 280,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-29T07:20:14Z",
+      "updated_at": "2027-01-02T18:00:21Z",
+      "default_branch": "main",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/277387282?v=4",
+      "category": "全站熱門",
+      "ai_intro": "NatuPy 是一個 Python 庫，以輕量級方程式模擬成人胸部自然運動，基於有限變形有限單元分析（FEM），可快速計算胸部表面 19 點位移。其核心技術將複雜 FEM 分析縮短至每幀約 1 毫秒，適用於 3D 角色動畫與成人身體模擬。",
+      "ai_intro_en": "NatuPy is a Python library simulating natural breast motion for 3D avatars using lightweight equations based on finite-deformation FEM. Its core tech reduces complex FEM analysis to ~1 ms per frame, ideal for 3D animation and adult body simulation."
+    },
+    {
+      "name": "bleed",
+      "full_name": "anomalyco/bleed",
+      "html_url": "https://github.com/anomalyco/bleed",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "stars": 2666,
+      "forks": 156,
+      "language": "Unknown",
+      "topics": [
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor",
+        "webassembly",
+        "webgpu"
+      ],
+      "created_at": "2026-12-29T14:47:44Z",
+      "updated_at": "2027-01-02T17:59:41Z",
+      "default_branch": "main",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/66570915?v=4",
+      "category": "AI 焦點",
+      "ai_intro": "Bleed 是一款瀏覽器內建的設計工具，整合佈局、照片編輯、實時著色器與程式碼於同一畫布，支援多人與 AI 代理協作。其核心亮點為無需帳號、資料儲存於本地，並提供桌面版（Alpha）以提升效能與使用體驗。",
+      "ai_intro_en": "Bleed is a browser-based design tool combining layout, photo editing, live shaders, and code on a single canvas, supporting collaboration between people and AI agents. Its core features include no account required, local file storage, and a desktop (alpha) version for enhanced performance."
+    }
+  ],
+  "news": [
+    {
+      "title": "大陸人工智能法邁步防 AI 失控 監管範圍延伸境外 業界關注 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KOGU5dFhfaFVmMHQxSkRVVWtvVHppZkhORzF1UG0xMTNPVEItZmJFckMwRk5UdGhXZHgtYWdLQl9OZkJKZkJEY042cFpTOUZjdmo5R2pwZWtWUdIBX0FVX3lxTE5xcmtHbHBfWExna2tTQ2JPLXNnZW5vR21sMkNZY1pRMjJyajRldFc5WlRhWS0tT1RlTzVGcHM4dlFyWC1yQ1JLWUNScWJseFFsTGlsdzhkRHhyRlRXa3Iw?oc=5",
+      "source": "經濟日報",
+      "lang": "zh",
+      "published_at": "2027-01-02T17:13:50+00:00",
+      "summary": "大陸人工智能法邁步防 AI 失控 監管範圍延伸境外 業界關注 經濟日報",
+      "score": 0,
+      "title_zh": "大陸人工智能法邁步防 AI 失控 監管範圍延伸境外 業界關注 - 經濟日報",
+      "summary_zh": "大陸人工智能法邁步防 AI 失控 監管範圍延伸境外 業界關注 經濟日報",
+      "title_en": "大陸人工智能法邁步防 AI 失控 監管範圍延伸境外 業界關注 - 經濟日報",
+      "summary_en": "大陸人工智能法邁步防 AI 失控 監管範圍延伸境外 業界關注 經濟日報"
+    },
+    {
+      "title": "美中晶片冷戰升級！美國祭出史上最嚴 AI 出口管制，中國放話報復、全球科技供應鏈緊繃 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSHBMRlFJek4wbGFiOXl6eW5OREFSdUNKbHZ5Y2dzZGFuTnRiNUFKSnJpY0RaSzM2NjR4NEc0RWg2UmtBZFdNenRuMzBKT0FMUkppZVFwX3BWbi1Udlc5V1E2cTJWb09PYzgyWHM0UktaSllNUUctUGpFRG5EN09uUTEwVnU2VG93QzdiVGhn?oc=5",
+      "source": "CMoney投資網誌",
+      "lang": "zh",
+      "published_at": "2027-01-02T17:00:24+00:00",
+      "summary": "美中晶片冷戰升級！美國祭出史上最嚴 AI 出口管制，中國放話報復、全球科技供應鏈緊繃 CMoney投資網誌",
+      "score": 0,
+      "title_zh": "美中晶片冷戰升級！美國祭出史上最嚴 AI 出口管制，中國放話報復、全球科技供應鏈緊繃 - CMoney投資網誌",
+      "summary_zh": "美中晶片冷戰升級！美國祭出史上最嚴 AI 出口管制，中國放話報復、全球科技供應鏈緊繃 CMoney投資網誌",
+      "title_en": "美中晶片冷戰升級！美國祭出史上最嚴 AI 出口管制，中國放話報復、全球科技供應鏈緊繃 - CMoney投資網誌",
+      "summary_en": "美中晶片冷戰升級！美國祭出史上最嚴 AI 出口管制，中國放話報復、全球科技供應鏈緊繃 CMoney投資網誌"
+    },
+    {
+      "title": "Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVm9IYW5pRVA1RlZrRGFmcFphek5CX25zbFB4VHFWdVVTdHBKdlgxZlg5UmVWWkl1Z0JrMWlJam1MbmRJNlk0U2s1b1JyaXJUWlFYWjJMOEpTdWRXQWhQZlpORTUzX1lLa09ieEhZUjB0QXBRbzlnUWNSRzNqMWdsbUQyM3lHbzM1TnJ6M3kxenFNQUFlZEgwaEo0c3N0YlFnWnd2NjltaTFtSVlIdmRTYldKVEtabmpobG9RSTVn?oc=5",
+      "source": "Reuters",
+      "lang": "en",
+      "published_at": "2027-01-02T16:59:45+00:00",
+      "summary": "Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws Reuters",
+      "score": 0,
+      "title_zh": "Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws - Reuters",
+      "summary_zh": "Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws Reuters",
+      "title_en": "Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws - Reuters",
+      "summary_en": "Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws Reuters"
+    },
+    {
+      "title": "OpenAI’s Altman warns AI has reached turning point, urges stronger oversight - The North State Journal",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlRXA5RGs1SE9BYndUT2FtNjBTa1NBazBVOXlyQlF3Y0JRY2FaTl9yM0p1SzVmYnctazJ1RVM2SHcyanpKUXg3S2tvYTd1N3RkZjN4X3VhOG9rZUpENVdCNzRjVURyVEJFMkdHUEpuUDRMMWlqX0Q0RQ?oc=5",
+      "source": "The North State Journal",
+      "lang": "en",
+      "published_at": "2027-01-02T16:55:00+00:00",
+      "summary": "OpenAI’s Altman warns AI has reached turning point, urges stronger oversight The North State Journal",
+      "score": 0,
+      "title_zh": "OpenAI’s Altman warns AI has reached turning point, urges stronger oversight - The North State Journal",
+      "summary_zh": "OpenAI’s Altman warns AI has reached turning point, urges stronger oversight The North State Journal",
+      "title_en": "OpenAI’s Altman warns AI has reached turning point, urges stronger oversight - The North State Journal",
+      "summary_en": "OpenAI’s Altman warns AI has reached turning point, urges stronger oversight The North State Journal"
+    },
+    {
+      "title": "美國候任眾議長呼籲暫停前沿AI模型開發 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kUVBtb0RGZHdFTVpoZ1JxSmR1WlY0a3lPSDNMNzl3STY1azFYRFUtbnR3eWxWTmxIeU82c284MnZweXNMdEpjRGt2V0VaOUF5M2JLYWF6WWFIYTZJY0x2U2s2OHJZQlJQTnc?oc=5",
+      "source": "TradingView",
+      "lang": "zh",
+      "published_at": "2027-01-02T16:07:40+00:00",
+      "summary": "美國候任眾議長呼籲暫停前沿AI模型開發 TradingView",
+      "score": 0,
+      "title_zh": "美國候任眾議長呼籲暫停前沿AI模型開發 - TradingView",
+      "summary_zh": "美國候任眾議長呼籲暫停前沿AI模型開發 TradingView",
+      "title_en": "美國候任眾議長呼籲暫停前沿AI模型開發 - TradingView",
+      "summary_en": "美國候任眾議長呼籲暫停前沿AI模型開發 TradingView"
+    },
+    {
+      "title": "憂AI失控 美國會擬立法設限 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KNDdzVjNOYjByb2U2NGM5dW02b1I5cUtGcXh3UVRmdFo1RjlCUi05WUZwVWQxSFZGRUxJWm1hT1ZGVG1MbkMwVzduaE5mWVNU0gFWQVVfeXFMUHJoa1gwUjN5LUFjaXB4eTNCcXg2Ql9nQlY1OUUtRXhFNG11SHZpczQyUE1ld2lRUEJ5dVpiRk5ocnpBT3IwZmFNVUhYSlhqY0tPRExtclE?oc=5",
+      "source": "UDN",
+      "lang": "zh",
+      "published_at": "2027-01-02T16:00:00+00:00",
+      "summary": "憂AI失控 美國會擬立法設限 UDN",
+      "score": 0,
+      "title_zh": "憂AI失控 美國會擬立法設限 - UDN",
+      "summary_zh": "憂AI失控 美國會擬立法設限 UDN",
+      "title_en": "憂AI失控 美國會擬立法設限 - UDN",
+      "summary_en": "憂AI失控 美國會擬立法設限 UDN"
+    },
+    {
+      "title": "Lifetime access to ChatGPT, Claude, Gemini, and 320+ other top AI models for $60 (Reg. $499) - 9to5Toys",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96M0FEZ05PbjlTVHFyQ3hERzZSZUplcTQzRHN6eGIyTHYtN3ZYOTZ1dWNhSjE3X1diSlZDbV9mbEhaYl9DRzF2ZW9YbVJ4M01mbElSQ1FXM2FGaHh4MzVCTHFSTzhURGo0eHI2OHdKazRsNUVqSUZPdXZ4WQ?oc=5",
+      "source": "9to5Toys",
+      "lang": "en",
+      "published_at": "2027-01-02T15:08:00+00:00",
+      "summary": "Lifetime access to ChatGPT, Claude, Gemini, and 320+ other top AI models for $60 (Reg. $499) 9to5Toys",
+      "score": 0,
+      "title_zh": "Lifetime access to ChatGPT, Claude, Gemini, and 320+ other top AI models for $60 (Reg. $499) - 9to5Toys",
+      "summary_zh": "Lifetime access to ChatGPT, Claude, Gemini, and 320+ other top AI models for $60 (Reg. $499) 9to5Toys",
+      "title_en": "Lifetime access to ChatGPT, Claude, Gemini, and 320+ other top AI models for $60 (Reg. $499) - 9to5Toys",
+      "summary_en": "Lifetime access to ChatGPT, Claude, Gemini, and 320+ other top AI models for $60 (Reg. $499) 9to5Toys"
+    },
+    {
+      "title": "Why Anthropic wants AI regulation — and how California's plan could help its $2 trillion stock: Chart of the Day - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUVVTUm5DY0FXWWlqX3NBM1JYSFZoWjZIVUFIbmJEVnk3M042bmJVTllTb2hVYXBCTmtlc1JJdXNtWXVHVU1kY3FkMXVZbnk4Q1BvZncwZU14RjR0alV2b1JXUlZ1M3JaamhmSHd6OW1NSWlpUTVWZV9ZLUZ1dVR3WFVLcW41bVk4NW53cDN4WXg3ajhEQ0tKWWdhcUlxeGhSaUNJRTV4akVnRmFVTkVVdGZrdklJblF4M1FGYVZ5MVN4N0kwMEVodk9oMUFXcU1ybVp5Q1hZSUZZV2lUNmVDNnFRaHNHRzlaSDF1RTVmQjNXMWhmREFUUg?oc=5",
+      "source": "Yahoo Finance",
+      "lang": "en",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "summary": "Why Anthropic wants AI regulation — and how California's plan could help its $2 trillion stock: Chart of the Day Yahoo Finance",
+      "score": 0,
+      "title_zh": "Why Anthropic wants AI regulation — and how California's plan could help its $2 trillion stock: Chart of the Day - Yahoo Finance",
+      "summary_zh": "Why Anthropic wants AI regulation — and how California's plan could help its $2 trillion stock: Chart of the Day Yahoo Finance",
+      "title_en": "Why Anthropic wants AI regulation — and how California's plan could help its $2 trillion stock: Chart of the Day - Yahoo Finance",
+      "summary_en": "Why Anthropic wants AI regulation — and how California's plan could help its $2 trillion stock: Chart of the Day Yahoo Finance"
+    },
+    {
+      "title": "Anthropic Has $900 Billion of Bills on the Books - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNODVWMTUwVldIT2RxY1VhZ0ZvUUNidEZ1Wjl0RmJnTTRxTV8tajNiODRnR2hrbzFOVURvZS1tZ3o0U2Z4aERjV3ktWl9BaXF5UG9jbVZ6Z3BTY3dtd016OGtfbEJzMGE5bVp2Vjh3WmpMUmZkWVhJekVxbHlxMlR3N2lYM3E3X0tJelhmcTBST2t3WFZ3Znc?oc=5",
+      "source": "24/7 Wall St.",
+      "lang": "en",
+      "published_at": "2027-01-02T13:52:00+00:00",
+      "summary": "Anthropic Has $900 Billion of Bills on the Books 24/7 Wall St.",
+      "score": 0,
+      "title_zh": "Anthropic Has $900 Billion of Bills on the Books - 24/7 Wall St.",
+      "summary_zh": "Anthropic Has $900 Billion of Bills on the Books 24/7 Wall St.",
+      "title_en": "Anthropic Has $900 Billion of Bills on the Books - 24/7 Wall St.",
+      "summary_en": "Anthropic Has $900 Billion of Bills on the Books 24/7 Wall St."
+    },
+    {
+      "title": "Is Google Gemini Free? Gemini AI Free Version Explained (2027) - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iREpNUDN0cWl4OUk2RWJuZHU1OUp5RVlQcXhjdmVISUtlb3NwZldETExEZnc5cHJJUm9BOGpxNmFHNjZvckFhVFdJZw?oc=5",
+      "source": "Fello AI",
+      "lang": "en",
+      "published_at": "2027-01-02T11:25:05+00:00",
+      "summary": "Is Google Gemini Free? Gemini AI Free Version Explained (2027) Fello AI",
+      "score": 0,
+      "title_zh": "Is Google Gemini Free? Gemini AI Free Version Explained (2027) - Fello AI",
+      "summary_zh": "Is Google Gemini Free? Gemini AI Free Version Explained (2027) Fello AI",
+      "title_en": "Is Google Gemini Free? Gemini AI Free Version Explained (2027) - Fello AI",
+      "summary_en": "Is Google Gemini Free? Gemini AI Free Version Explained (2027) Fello AI"
+    },
+    {
+      "title": "Anthropic's data scandal grows as more tracking tools surface - Axios",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aX0ZsV1JCTXBDb3pjT3E0Z3JXLVJIRUg0RGpmZGl4N1VKZEhyOGtrS3BHektpS19BSzA1czhGNllWRll6ZWQ2X24tTjdCZDRRektUOEJXSHBobVNIQ2JvSVdORFlTcHppTnhCbk5qOGJCQUF6OW1KelRfejk?oc=5",
+      "source": "Axios",
+      "lang": "en",
+      "published_at": "2027-01-02T03:39:31+00:00",
+      "summary": "Anthropic's data scandal grows as more tracking tools surface Axios",
+      "score": 0,
+      "title_zh": "Anthropic's data scandal grows as more tracking tools surface - Axios",
+      "summary_zh": "Anthropic's data scandal grows as more tracking tools surface Axios",
+      "title_en": "Anthropic's data scandal grows as more tracking tools surface - Axios",
+      "summary_en": "Anthropic's data scandal grows as more tracking tools surface Axios"
+    },
+    {
+      "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+      "source": "Mashable",
+      "lang": "en",
+      "published_at": "2027-01-02T01:27:06+00:00",
+      "summary": "OpenAI releases AI agent wedding photos and investigation findings Mashable",
+      "score": 0,
+      "title_zh": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
+      "summary_zh": "OpenAI releases AI agent wedding photos and investigation findings Mashable",
+      "title_en": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
+      "summary_en": "OpenAI releases AI agent wedding photos and investigation findings Mashable"
+    }
+  ]
+}
